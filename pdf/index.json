@@ -1,0 +1,54 @@
+{
+ "version": "20261205T133428Z",
+ "built_at": "2026-12-05T13:35:04.000Z",
+ "tabs": {
+  "overview": {
+   "file": "overview.pdf",
+   "title": "League overview"
+  },
+  "bra": {
+   "file": "bra.pdf",
+   "title": "Bradley"
+  },
+  "bel": {
+   "file": "bel.pdf",
+   "title": "Belmont"
+  },
+  "uni": {
+   "file": "uni.pdf",
+   "title": "Northern Iowa"
+  },
+  "val": {
+   "file": "val.pdf",
+   "title": "Valparaiso"
+  },
+  "mur": {
+   "file": "mur.pdf",
+   "title": "Murray State"
+  },
+  "siu": {
+   "file": "siu.pdf",
+   "title": "Southern Illinois"
+  },
+  "inst": {
+   "file": "inst.pdf",
+   "title": "Indiana State"
+  },
+  "drk": {
+   "file": "drk.pdf",
+   "title": "Drake"
+  },
+  "uic": {
+   "file": "uic.pdf",
+   "title": "UIC"
+  },
+  "eva": {
+   "file": "eva.pdf",
+   "title": "Evansville"
+  },
+  "ilst": {
+   "file": "ilst.pdf",
+   "title": "Illinois State"
+  }
+ }
+}

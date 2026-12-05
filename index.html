@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>MVC Opponent Scouting Report · Bradley MBB 2026-27</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;800&amp;display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%23E3173E%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="theme.css?v=07b77033">
+<link rel="stylesheet" href="styles.css?v=07b77033">
+<link rel="stylesheet" href="site.css?v=07b77033">
+<link rel="stylesheet" href="print.css?v=07b77033">
+</head>
+<body>
+<div class="site-bar" id="site-bar">
+  <span class="site-bar-title">Bradley MBB · MVC scouting</span>
+  <span class="site-bar-updated" id="site-updated">Loading data…</span>
+  <a class="site-bar-link" id="pdf-today" href="#" hidden>Today's PDF</a>
+  <button class="site-bar-btn" type="button" id="export-pdf" title="Export the tab you are viewing as an A4 portrait PDF">Export PDF (A4)</button>
+</div>
+<p class="sr-print-meta" id="print-meta" hidden></p>
+<div class="sr" id="report">
+  <header class="sr-head" id="top">
+    <p class="sr-kicker">Missouri Valley Conference · 2026-27 · Prepared for the Bradley men's basketball staff</p>
+    <h1 class="sr-title" id="title">MVC Opponent Scouting Report</h1>
+    <p class="sr-dek" id="dek">So far, <b class="sr-lead" data-draw="leader" data-metric="ppp_net" data-source="tm">—</b> has the best net points per possession, <b class="sr-lead" data-draw="leader" data-metric="pace40" data-source="tm">—</b> plays fastest and <b class="sr-lead" data-draw="leader" data-metric="pace40" data-dir="low" data-source="tm">—</b> slowest. Early numbers include non-conference games, some against non-Division I teams, so read them as directional.</p>
+  </header>
+  <nav class="sr-tabs" role="tablist" aria-label="Report sections" id="tabs">
+    <button class="sr-tab" role="tab" type="button" id="tab-overview" data-target="overview" aria-selected="true">League overview</button><button class="sr-tab" role="tab" type="button" id="tab-bra" data-target="bra" aria-selected="false"><span class="sr-tab-n">BU</span>Bradley</button><button class="sr-tab" role="tab" type="button" id="tab-bel" data-target="bel" aria-selected="false"><span class="sr-tab-n">1</span>Belmont</button><button class="sr-tab" role="tab" type="button" id="tab-uni" data-target="uni" aria-selected="false"><span class="sr-tab-n">2</span>Northern Iowa</button><button class="sr-tab" role="tab" type="button" id="tab-val" data-target="val" aria-selected="false"><span class="sr-tab-n">3</span>Valparaiso</button><button class="sr-tab" role="tab" type="button" id="tab-mur" data-target="mur" aria-selected="false"><span class="sr-tab-n">4</span>Murray State</button><button class="sr-tab" role="tab" type="button" id="tab-siu" data-target="siu" aria-selected="false"><span class="sr-tab-n">5</span>Southern Illinois</button><button class="sr-tab" role="tab" type="button" id="tab-inst" data-target="inst" aria-selected="false"><span class="sr-tab-n">6</span>Indiana State</button><button class="sr-tab" role="tab" type="button" id="tab-drk" data-target="drk" aria-selected="false"><span class="sr-tab-n">7</span>Drake</button><button class="sr-tab" role="tab" type="button" id="tab-uic" data-target="uic" aria-selected="false"><span class="sr-tab-n">8</span>UIC</button><button class="sr-tab" role="tab" type="button" id="tab-eva" data-target="eva" aria-selected="false"><span class="sr-tab-n">9</span>Evansville</button><button class="sr-tab" role="tab" type="button" id="tab-ilst" data-target="ilst" aria-selected="false"><span class="sr-tab-n">10</span>Illinois State</button>
+  </nav>
+  <section class="sr-page" id="overview" hidden aria-labelledby="overview-h">
+    <h2 class="sr-h2" id="overview-h">League overview</h2>
+    <p class="sr-prose sr-narrow">Opponents are listed in the order Bradley plays them. Possessions use the tactical formula <span class="sr-code">FGA − OREB + TOV + 0.44 × FTA</span>, averaged between a team and its opponents; pace is those possessions per 40 minutes, so overtime does not inflate it. A college-calibrated version (0.475 × FTA, as Sports-Reference uses) is shown beside it.</p>
+    <div class="sr-controls" id="season-control">
+      <label class="sr-label" for="season-select">Season</label>
+      <select class="dash-select" id="season-select" aria-label="Season">
+        <option value="2026-27" selected>2026-27 (to date)</option>
+        <option value="2025-26">2025-26 (full season)</option>
+      </select>
+    </div>
+    <div class="sr-grid2">
+      <article class="sr-card" id="eff-card">
+        <h3 class="sr-h3">Offense vs defense, points per possession</h3>
+        <p class="sr-note">Up and right is better. Dashed lines mark the MVC average.</p>
+        <div class="sr-chart" data-draw="eff" data-source="tm"></div>
+      </article>
+      <article class="sr-card" id="pace-card">
+        <h3 class="sr-h3">Pace, possessions per 40 minutes</h3>
+        <p class="sr-note">Bradley highlighted; the line marks the MVC average.</p>
+        <div class="sr-chart" data-draw="pace" data-source="tm"></div>
+      </article>
+    </div>
+    <article class="sr-card" id="kp-card">
+      <h3 class="sr-h3">MVC teams on the national scale · KenPom</h3>
+      <p class="sr-note">Ranks are out of 365 Division I teams and adjust each game for opponent strength and location; 1 = best (green = top 100, red = bottom 100). Margin = points per 100 possessions better or worse than an average Division I team. Tempo = possessions per 40 minutes, adjusted. Schedule: 1 = toughest so far. Height and experience: 1 = tallest, most experienced. Current season only: the season menu does not apply here. Data through <b data-draw="v" data-source="kenpom" data-field="through" data-where="team_id=bra">—</b>.</p>
+      <div class="sr-scroll">
+        <table class="sr-table sr-kpl" data-source="kenpom" data-row-key="key">
+          <thead><tr><th data-field="team">Team</th><th data-field="record">Record</th><th data-field="rk_em">National</th><th data-field="em">Margin /100</th><th data-field="rk_oe">Offense</th><th data-field="rk_de">Defense</th><th data-field="tempo">Tempo</th><th data-field="rk_sos">Schedule</th><th data-field="rk_hgt">Height</th><th data-field="rk_exp">Experience</th></tr></thead>
+          <tbody data-draw="kpl"></tbody>
+        </table>
+      </div>
+    </article>
+    <article class="sr-card" id="league-card">
+      <h3 class="sr-h3">Every MVC team: tempo, efficiency and the four factors</h3>
+      <p class="sr-note">PPP = points per possession. TO% = turnovers per possession. OR% = share of own misses rebounded. FT rate = free-throw attempts per field-goal attempt. "Opp" columns are what the team allows.</p>
+      <div class="sr-scroll">
+        <table class="sr-table sr-league" data-source="tm" data-row-key="key">
+          <thead><tr><th data-field="team">Team</th><th data-field="record">Record</th><th data-field="poss_g">Poss/G</th><th data-field="pace40">Pace/40</th><th data-field="pace40_ncaa">Pace (0.475)</th><th data-field="ppg">PPG</th><th data-field="opp_ppg">Opp PPG</th><th data-field="ppp_o">Off PPP</th><th data-field="ppp_d">Def PPP</th><th data-field="ppp_net">Net PPP</th><th data-field="efg_o">eFG%</th><th data-field="tov_o">TO%</th><th data-field="orb_o">OR%</th><th data-field="ftr_o">FT rate</th><th data-field="efg_d">Opp eFG%</th><th data-field="tov_d">Forced TO%</th><th data-field="orb_d">Opp OR%</th><th data-field="ftr_d">Opp FT rate</th><th data-field="fg3a_rate_o">3PA rate</th><th data-field="fg3_pct_o">3P%</th><th data-field="fg3_pct_d">Opp 3P%</th></tr></thead>
+          <tbody data-draw="league"></tbody>
+        </table>
+      </div>
+    </article>
+  </section>
+  
+<section class="sr-page" id="bra" hidden aria-labelledby="bra-h">
+  <header class="sr-team-head" id="bra-head">
+    <p class="sr-kicker">Self-scout · MVC opener: Fri, Dec 18 vs Belmont · home</p>
+    <h2 class="sr-h2" id="bra-h">Bradley Braves</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Head coach Brian Wardle · <a class="sr-link" href="https://bradleybraves.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="bra-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=bra-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=bra-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=bra-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=bra-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=bra-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=bra-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=bra-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=bra-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=bra-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=bra-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=bra-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=bra-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=bra-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=bra-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=bra-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=bra">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=bra" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=bra-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="bra-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">The tallest rotation in the league (<b data-draw="v" data-source="size" data-field="mw_ht" data-where="key=bra|All">—</b> weighted by minutes, MVC #<b data-draw="v" data-source="size" data-field="rk_mw" data-where="key=bra|All">—</b>) playing a slow game: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=bra-202627">—</b> possessions per 40 (MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=bra-202627">—</b>), down from <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=bra-202526">—</b> last season. The defense has carried it: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=bra-202627" data-dp="2">—</b> points allowed per possession (MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=bra-202627">—</b>), with opponents at <b data-draw="v" data-source="tm" data-field="efg_d" data-where="key=bra-202627">—</b>% eFG and <b data-draw="v" data-source="tm" data-field="fg3_pct_d" data-where="key=bra-202627">—</b>% from three. The offense has not followed: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=bra-202627" data-dp="2">—</b> points per possession (MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=bra-202627">—</b>), after <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=bra-202526" data-dp="2">—</b> (MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=bra-202526">—</b>) last season. So far, four of seven games have been decided by five points or fewer (2-2).</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>Tallest rotation</li><li>Slow pace</li><li>Defense first</li><li>Three-heavy</li><li>Turnovers up</li></ul>
+    </article>
+    <article class="sr-card" id="bra-keys">
+      <h3 class="sr-h3">Self-scout: strengths and gaps</h3>
+      <ol class="sr-keys"><li><strong>Shot-making is the gap.</strong> eFG <b data-draw="v" data-source="tm" data-field="efg_o" data-where="key=bra-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_efg_o" data-where="key=bra-202627">—</b>) and <b data-draw="v" data-source="tm" data-field="fg2_pct_o" data-where="key=bra-202627">—</b>% on twos (MVC #<b data-draw="v" data-source="tm" data-field="rk_fg2_pct_o" data-where="key=bra-202627">—</b>). Threes make up <b data-draw="v" data-source="tm" data-field="fg3a_rate_o" data-where="key=bra-202627">—</b>% of the shots (MVC #<b data-draw="v" data-source="tm" data-field="rk_fg3a_rate_o" data-where="key=bra-202627">—</b>) and go in at <b data-draw="v" data-source="tm" data-field="fg3_pct_o" data-where="key=bra-202627">—</b>%, against <b data-draw="v" data-source="tm" data-field="fg3_pct_o" data-where="key=bra-202526">—</b>% last season.</li><li><strong>Ball security slipped.</strong> Turnovers on <b data-draw="v" data-source="tm" data-field="tov_o" data-where="key=bra-202627">—</b>% of possessions (MVC #<b data-draw="v" data-source="tm" data-field="rk_tov_o" data-where="key=bra-202627">—</b>), after <b data-draw="v" data-source="tm" data-field="tov_o" data-where="key=bra-202526">—</b>% last season (MVC #<b data-draw="v" data-source="tm" data-field="rk_tov_o" data-where="key=bra-202526">—</b>).</li><li><strong>Not getting to the line.</strong> Free-throw rate <b data-draw="v" data-source="tm" data-field="ftr_o" data-where="key=bra-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_ftr_o" data-where="key=bra-202627">—</b>), down from <b data-draw="v" data-source="tm" data-field="ftr_o" data-where="key=bra-202526">—</b>%.</li><li><strong>The defense is the base.</strong> Opponents' eFG <b data-draw="v" data-source="tm" data-field="efg_d" data-where="key=bra-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_efg_d" data-where="key=bra-202627">—</b>) and free-throw rate allowed <b data-draw="v" data-source="tm" data-field="ftr_d" data-where="key=bra-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_ftr_d" data-where="key=bra-202627">—</b>). One gap despite the size: blocks on <b data-draw="v" data-source="tm" data-field="blk_pct" data-where="key=bra-202627">—</b>% of opponents' twos (MVC #<b data-draw="v" data-source="tm" data-field="rk_blk_pct" data-where="key=bra-202627">—</b>).</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="bra-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>Bradley 2025-26</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="bra" data-source="tm"></div>
+  </article>
+  <article class="sr-card" id="bra-size">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. Last-but-one column: inches taller (+) or shorter (&minus;) than the average of the other 10 MVC teams' same group.</p>
+    <p class="sr-prose">Rotation height <b data-draw="v" data-source="size" data-field="mw_ht" data-where="key=bra|All">—</b> (MVC #<b data-draw="v" data-source="size" data-field="rk_mw" data-where="key=bra|All">—</b> of 11) · <b data-draw="v" data-source="size" data-field="vs_mvc" data-where="key=bra|All" data-fmt="sign">—</b> in vs the other MVC teams · Tallest: <b data-draw="v" data-source="size" data-field="tallest" data-where="key=bra|All">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_mvc">vs other MVC teams (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size" data-team="bra"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="bra-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="bra" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="bra-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="bra-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="bra">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="bra"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="bra-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="bra"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section class="sr-page" id="bel" aria-labelledby="bel-h">
+  <header class="sr-team-head" id="bel-head">
+    <p class="sr-kicker">Opponent 1 of 10 · vs Bradley: Fri, Dec 18 · home &nbsp;|&nbsp; Tue, Feb 9 · away</p>
+    <h2 class="sr-h2" id="bel-h">Belmont Bruins</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Coach Evan Bradds (1st season; Belmont alum, previously a Duke assistant and Utah Jazz player-development coach) · <a class="sr-link" href="https://belmontbruins.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="bel-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=bel-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=bel-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=bel-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=bel-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=bel-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=bel-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=bel-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=bel-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=bel-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=bel-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=bel-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=bel-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=bel-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=bel-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=bel-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=bel">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=bel" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=bel-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="bel-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">A full reset. Casey Alexander left for Kansas State and only Jabez Jenkins remains from last season's top six in minutes. Last year's Bruins were the league's best shooting team (<b data-draw="v" data-source="tm" data-field="efg_o" data-where="key=bel-202526">—</b>% eFG, MVC #<b data-draw="v" data-source="tm" data-field="rk_efg_o" data-where="key=bel-202526">—</b>); this version is winning with length and defense. Opponents shoot <b data-draw="v" data-source="tm" data-field="efg_d" data-where="key=bel-202627">—</b>% eFG (MVC #<b data-draw="v" data-source="tm" data-field="rk_efg_d" data-where="key=bel-202627">—</b>) and <b data-draw="v" data-source="tm" data-field="fg3_pct_d" data-where="key=bel-202627">—</b>% from three, and Belmont grabs <b data-draw="v" data-source="tm" data-field="orb_o" data-where="key=bel-202627">—</b>% of its own misses. The cost is the ball: turnovers on <b data-draw="v" data-source="tm" data-field="tov_o" data-where="key=bel-202627">—</b>% of possessions (MVC #<b data-draw="v" data-source="tm" data-field="rk_tov_o" data-where="key=bel-202627">—</b>). Belmont has already played <b data-draw="v" data-source="mix" data-field="non_d1" data-where="team_id=bel" data-dp="0">—</b> non-Division I teams, so expect the defensive numbers to come back toward the pack.</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>New coach</li><li>7-1 Neugebauer inside</li><li>Offensive glass</li><li>Turnover-prone</li><li>Smiley-centric scoring</li></ul>
+    </article>
+    <article class="sr-card" id="bel-keys">
+      <h3 class="sr-h3">Statistical keys to beat them</h3>
+      <ol class="sr-keys"><li><strong>Make them handle pressure.</strong> Belmont gives it away on <b data-draw="v" data-source="tm" data-field="tov_o" data-where="key=bel-202627">—</b>% of possessions (MVC #<b data-draw="v" data-source="tm" data-field="rk_tov_o" data-where="key=bel-202627">—</b>). Vincent Neugebauer averages <b data-draw="v" data-source="pm" data-field="tov" data-where="key=bel|Vincent Neugebauer">—</b> turnovers per game: dig and double when he catches it inside.</li><li><strong>Run Jack Smiley off the line.</strong> <b data-draw="v" data-source="pm" data-field="fg3a" data-where="key=bel|Jack Smiley">—</b> three-point attempts per game at <b data-draw="v" data-source="pm" data-field="fg3_pct" data-where="key=bel|Jack Smiley">—</b>%, <b data-draw="v" data-source="pm" data-field="usg" data-where="key=bel|Jack Smiley">—</b>% usage. The team shoots <b data-draw="v" data-source="tm" data-field="fg3_pct_o" data-where="key=bel-202627">—</b>% from three: make someone else beat you.</li><li><strong>Finish every possession with a box-out.</strong> Offensive rebound rate <b data-draw="v" data-source="tm" data-field="orb_o" data-where="key=bel-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_orb_o" data-where="key=bel-202627">—</b>).</li><li><strong>Keep shooting.</strong> Opponents take <b data-draw="v" data-source="tm" data-field="fg3a_rate_d" data-where="key=bel-202627">—</b>% of their shots from three against Belmont but make only <b data-draw="v" data-source="tm" data-field="fg3_pct_d" data-where="key=bel-202627">—</b>%. That will not hold.</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="bel-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>Belmont 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>Belmont 2025-26</li>
+      <li><span class="sr-key sr-key-brad"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="bel" data-source="tm"></div>
+  </article>
+  <article class="sr-card sr-size-card">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. "vs Bradley" = inches taller (+) or shorter (&minus;) than Bradley's same group, minutes-weighted.</p>
+    <p class="sr-prose">Rotation height <b data-draw="sz" data-col="mw_ht">—</b> (MVC #<b data-draw="sz" data-col="rk_mw">—</b> of 11) · Bradley <b data-draw="sz" data-col="mw_ht" data-team="bra">—</b> · Tallest: <b data-draw="sz" data-col="tallest">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_bra">vs Bradley (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="bel-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="bel" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="bel-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="bel-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="bel">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="bel"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="bel-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="bel"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section class="sr-page" id="uni" hidden aria-labelledby="uni-h">
+  <header class="sr-team-head" id="uni-head">
+    <p class="sr-kicker">Opponent 2 of 10 · vs Bradley: Mon, Dec 21 · away &nbsp;|&nbsp; Mon, Feb 15 · home</p>
+    <h2 class="sr-h2" id="uni-h">Northern Iowa Panthers</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Coach Kyle Green (1st season; longtime UNI assistant, most recently on Iowa State&#x27;s staff) · <a class="sr-link" href="https://unipanthers.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="uni-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=uni-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=uni-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=uni-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=uni-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=uni-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=uni-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=uni-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=uni-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=uni-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=uni-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=uni-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=uni-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=uni-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=uni-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=uni-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=uni">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=uni" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=uni-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="uni-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">Not Ben Jacobson's UNI. Jacobson left for Utah State and none of last season's top six in minutes are back. The 2025-26 Panthers were the slowest team in the league (<b data-draw="v" data-source="tm" data-field="pace40" data-where="key=uni-202526">—</b> possessions per 40, MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=uni-202526">—</b>); Green's group plays at <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=uni-202627">—</b> (MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=uni-202627">—</b>), steals the ball on <b data-draw="v" data-source="tm" data-field="stl_pct" data-where="key=uni-202627">—</b>% of possessions and gets to the line (FT rate <b data-draw="v" data-source="tm" data-field="ftr_o" data-where="key=uni-202627">—</b>%). The defense has not held up: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=uni-202627" data-dp="2">—</b> points allowed per possession (MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=uni-202627">—</b>), with opponents rebounding <b data-draw="v" data-source="tm" data-field="orb_d" data-where="key=uni-202627">—</b>% of their misses and a <b data-draw="v" data-source="tm" data-field="ftr_d" data-where="key=uni-202627">—</b>% FT rate against.</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>New coach</li><li>Up-tempo</li><li>Gambling pressure</li><li>Fouls a lot</li><li>Leaky defensive glass</li></ul>
+    </article>
+    <article class="sr-card" id="uni-keys">
+      <h3 class="sr-h3">Statistical keys to beat them</h3>
+      <ol class="sr-keys"><li><strong>Crash the offensive glass.</strong> Opponents rebound <b data-draw="v" data-source="tm" data-field="orb_d" data-where="key=uni-202627">—</b>% of their misses against UNI (MVC #<b data-draw="v" data-source="tm" data-field="rk_orb_d" data-where="key=uni-202627">—</b>).</li><li><strong>Attack the rim and get to the bonus.</strong> UNI commits <b data-draw="v" data-source="tm" data-field="pf_g" data-where="key=uni-202627">—</b> fouls per game and allows a <b data-draw="v" data-source="tm" data-field="ftr_d" data-where="key=uni-202627">—</b>% FT rate (MVC #<b data-draw="v" data-source="tm" data-field="rk_ftr_d" data-where="key=uni-202627">—</b>).</li><li><strong>Handle the pressure.</strong> Steal rate <b data-draw="v" data-source="tm" data-field="stl_pct" data-where="key=uni-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_stl_pct" data-where="key=uni-202627">—</b>): reverse the ball, no lazy wing entries.</li><li><strong>Load up on Greyson Uelmen.</strong> <b data-draw="v" data-source="pm" data-field="pts" data-where="key=uni|Greyson Uelmen">—</b> ppg, <b data-draw="v" data-source="pm" data-field="fta" data-where="key=uni|Greyson Uelmen">—</b> free-throw attempts and <b data-draw="v" data-source="pm" data-field="tov" data-where="key=uni|Greyson Uelmen">—</b> turnovers per game: show crowds and make him give it up.</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="uni-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>Northern Iowa 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>Northern Iowa 2025-26</li>
+      <li><span class="sr-key sr-key-brad"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="uni" data-source="tm"></div>
+  </article>
+  <article class="sr-card sr-size-card">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. "vs Bradley" = inches taller (+) or shorter (&minus;) than Bradley's same group, minutes-weighted.</p>
+    <p class="sr-prose">Rotation height <b data-draw="sz" data-col="mw_ht">—</b> (MVC #<b data-draw="sz" data-col="rk_mw">—</b> of 11) · Bradley <b data-draw="sz" data-col="mw_ht" data-team="bra">—</b> · Tallest: <b data-draw="sz" data-col="tallest">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_bra">vs Bradley (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="uni-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="uni" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="uni-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="uni-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="uni">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="uni"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="uni-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="uni"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section class="sr-page" id="val" hidden aria-labelledby="val-h">
+  <header class="sr-team-head" id="val-head">
+    <p class="sr-kicker">Opponent 3 of 10 · vs Bradley: Tue, Dec 29 · home &nbsp;|&nbsp; Thu, Feb 18 · away</p>
+    <h2 class="sr-h2" id="val-h">Valparaiso Beacons</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Coach Roger Powell Jr. (4th season) · <a class="sr-link" href="https://valpoathletics.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="val-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=val-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=val-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=val-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=val-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=val-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=val-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=val-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=val-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=val-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=val-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=val-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=val-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=val-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=val-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=val-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=val">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=val" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=val-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="val-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">A physical, downhill team that lives at the free-throw line and defends. Valpo's FT rate is <b data-draw="v" data-source="tm" data-field="ftr_o" data-where="key=val-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_ftr_o" data-where="key=val-202627">—</b>) and it turns it over on just <b data-draw="v" data-source="tm" data-field="tov_o" data-where="key=val-202627">—</b>% of possessions (MVC #<b data-draw="v" data-source="tm" data-field="rk_tov_o" data-where="key=val-202627">—</b>), but it is the league's worst three-point team so far (<b data-draw="v" data-source="tm" data-field="fg3_pct_o" data-where="key=val-202627">—</b>%, MVC #<b data-draw="v" data-source="tm" data-field="rk_fg3_pct_o" data-where="key=val-202627">—</b>) and assists only <b data-draw="v" data-source="tm" data-field="ast_rate_o" data-where="key=val-202627">—</b>% of its baskets (MVC #<b data-draw="v" data-source="tm" data-field="rk_ast_rate_o" data-where="key=val-202627">—</b>). The defense ends possessions: opponents rebound only <b data-draw="v" data-source="tm" data-field="orb_d" data-where="key=val-202627">—</b>% of their misses (MVC #<b data-draw="v" data-source="tm" data-field="rk_orb_d" data-where="key=val-202627">—</b>) and shoot <b data-draw="v" data-source="tm" data-field="efg_d" data-where="key=val-202627">—</b>% eFG (MVC #<b data-draw="v" data-source="tm" data-field="rk_efg_d" data-where="key=val-202627">—</b>). Already won at Purdue.</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>Free-throw volume</li><li>Drive / isolation</li><li>Elite defensive glass</li><li>Low 3P%</li><li>Ball-secure</li></ul>
+    </article>
+    <article class="sr-card" id="val-keys">
+      <h3 class="sr-h3">Statistical keys to beat them</h3>
+      <ol class="sr-keys"><li><strong>Defend without fouling.</strong> FT rate <b data-draw="v" data-source="tm" data-field="ftr_o" data-where="key=val-202627">—</b>%; JT Pettigrew takes <b data-draw="v" data-source="pm" data-field="fta" data-where="key=val|JT Pettigrew">—</b> free throws per game. Wall up, no reach-ins on drives.</li><li><strong>Pack the paint and live with threes.</strong> The team shoots <b data-draw="v" data-source="tm" data-field="fg3_pct_o" data-where="key=val-202627">—</b>% from three. Rakim Chaney (<b data-draw="v" data-source="pm" data-field="fg3a" data-where="key=val|Rakim Chaney">—</b> attempts at <b data-draw="v" data-source="pm" data-field="fg3_pct" data-where="key=val|Rakim Chaney">—</b>%) is the one to close out on.</li><li><strong>No gambling.</strong> They rarely give it away (<b data-draw="v" data-source="tm" data-field="tov_o" data-where="key=val-202627">—</b>% turnover rate): win with half-court stops, not steals.</li><li><strong>Second chances will be scarce.</strong> Opponents rebound <b data-draw="v" data-source="tm" data-field="orb_d" data-where="key=val-202627">—</b>% of their misses: send fewer to the glass and get back.</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="val-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>Valparaiso 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>Valparaiso 2025-26</li>
+      <li><span class="sr-key sr-key-brad"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="val" data-source="tm"></div>
+  </article>
+  <article class="sr-card sr-size-card">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. "vs Bradley" = inches taller (+) or shorter (&minus;) than Bradley's same group, minutes-weighted.</p>
+    <p class="sr-prose">Rotation height <b data-draw="sz" data-col="mw_ht">—</b> (MVC #<b data-draw="sz" data-col="rk_mw">—</b> of 11) · Bradley <b data-draw="sz" data-col="mw_ht" data-team="bra">—</b> · Tallest: <b data-draw="sz" data-col="tallest">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_bra">vs Bradley (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="val-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="val" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="val-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="val-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="val">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="val"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="val-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="val"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section class="sr-page" id="mur" hidden aria-labelledby="mur-h">
+  <header class="sr-team-head" id="mur-head">
+    <p class="sr-kicker">Opponent 4 of 10 · vs Bradley: Mon, Jan 4 · home &nbsp;|&nbsp; Wed, Jan 27 · away</p>
+    <h2 class="sr-h2" id="mur-h">Murray State Racers</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Coach Ryan Miller (2nd season; picked 1st in the 2026-27 MVC preseason poll) · <a class="sr-link" href="https://goracers.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="mur-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=mur-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=mur-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=mur-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=mur-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=mur-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=mur-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=mur-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=mur-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=mur-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=mur-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=mur-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=mur-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=mur-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=mur-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=mur-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=mur">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=mur" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=mur-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="mur-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">Arguably the best team on the schedule so far, and the fastest: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=mur-202627">—</b> possessions per 40 (MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=mur-202627">—</b>), <b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=mur">—</b> against Division I with a <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=mur" data-fmt="sign">—</b> average margin, including a win over Wisconsin. A heavily international roster, with several French players. Roman Domon, the 2025-26 MVC Freshman and Sixth Man of the Year, is the engine: <b data-draw="v" data-source="pm" data-field="pts" data-where="key=mur|Roman Domon">—</b> ppg on <b data-draw="v" data-source="pm" data-field="usg" data-where="key=mur|Roman Domon">—</b>% usage and <b data-draw="v" data-source="pm" data-field="fta" data-where="key=mur|Roman Domon">—</b> free-throw attempts per game. Brayden Shorter is the shooter (<b data-draw="v" data-source="pm" data-field="fg3a" data-where="key=mur|Brayden Shorter">—</b> attempts at <b data-draw="v" data-source="pm" data-field="fg3_pct" data-where="key=mur|Brayden Shorter">—</b>%). The defense creates offense: turnovers on <b data-draw="v" data-source="tm" data-field="tov_d" data-where="key=mur-202627">—</b>% of opponent possessions (MVC #<b data-draw="v" data-source="tm" data-field="rk_tov_d" data-where="key=mur-202627">—</b>).</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>Fastest pace</li><li>Domon downhill</li><li>Shorter catch-and-shoot</li><li>Forces turnovers</li><li>Offensive glass</li></ul>
+    </article>
+    <article class="sr-card" id="mur-keys">
+      <h3 class="sr-h3">Statistical keys to beat them</h3>
+      <ol class="sr-keys"><li><strong>Build a wall on Domon and don't foul.</strong> <b data-draw="v" data-source="pm" data-field="fta" data-where="key=mur|Roman Domon">—</b> free-throw attempts per game at <b data-draw="v" data-source="pm" data-field="ft_pct" data-where="key=mur|Roman Domon">—</b>%. He shoots <b data-draw="v" data-source="pm" data-field="fg3_pct" data-where="key=mur|Roman Domon">—</b>% from three: go under screens and make him a jump shooter.</li><li><strong>No air space for Shorter.</strong> <b data-draw="v" data-source="pm" data-field="fg3a" data-where="key=mur|Brayden Shorter">—</b> three-point attempts per game at <b data-draw="v" data-source="pm" data-field="fg3_pct" data-where="key=mur|Brayden Shorter">—</b>%: top-lock, switch, never help off him.</li><li><strong>Value the ball.</strong> Murray forces turnovers on <b data-draw="v" data-source="tm" data-field="tov_d" data-where="key=mur-202627">—</b>% of possessions; live-ball turnovers feed the fastest transition game in the league.</li><li><strong>Gang-rebound.</strong> Offensive rebound rate <b data-draw="v" data-source="tm" data-field="orb_o" data-where="key=mur-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_orb_o" data-where="key=mur-202627">—</b>); Brigham Rogers (ex-Belmont) grabs <b data-draw="v" data-source="pm" data-field="orb" data-where="key=mur|Brigham Rogers">—</b> offensive boards per game.</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="mur-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>Murray State 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>Murray State 2025-26</li>
+      <li><span class="sr-key sr-key-brad"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="mur" data-source="tm"></div>
+  </article>
+  <article class="sr-card sr-size-card">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. "vs Bradley" = inches taller (+) or shorter (&minus;) than Bradley's same group, minutes-weighted.</p>
+    <p class="sr-prose">Rotation height <b data-draw="sz" data-col="mw_ht">—</b> (MVC #<b data-draw="sz" data-col="rk_mw">—</b> of 11) · Bradley <b data-draw="sz" data-col="mw_ht" data-team="bra">—</b> · Tallest: <b data-draw="sz" data-col="tallest">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_bra">vs Bradley (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="mur-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="mur" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="mur-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="mur-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="mur">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="mur"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="mur-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="mur"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section class="sr-page" id="siu" hidden aria-labelledby="siu-h">
+  <header class="sr-team-head" id="siu-head">
+    <p class="sr-kicker">Opponent 5 of 10 · vs Bradley: Sat, Jan 9 · away &nbsp;|&nbsp; Sun, Feb 21 · home</p>
+    <h2 class="sr-h2" id="siu-h">Southern Illinois Salukis</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Coach Scott Nagy · <a class="sr-link" href="https://siusalukis.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="siu-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=siu-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=siu-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=siu-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=siu-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=siu-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=siu-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=siu-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=siu-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=siu-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=siu-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=siu-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=siu-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=siu-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=siu-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=siu-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=siu">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=siu" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=siu-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="siu-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">A guard-driven team built around Jalen Haynes: <b data-draw="v" data-source="pm" data-field="pts" data-where="key=siu|Jalen Haynes">—</b> ppg, <b data-draw="v" data-source="pm" data-field="usg" data-where="key=siu|Jalen Haynes">—</b>% usage, <b data-draw="v" data-source="pm" data-field="fta" data-where="key=siu|Jalen Haynes">—</b> free-throw attempts per game. The Salukis have changed their shot profile: <b data-draw="v" data-source="tm" data-field="fg3a_rate_o" data-where="key=siu-202627">—</b>% of shots from three this season against <b data-draw="v" data-source="tm" data-field="fg3a_rate_o" data-where="key=siu-202526">—</b>% last season, and they make their free throws (<b data-draw="v" data-source="tm" data-field="ft_pct_o" data-where="key=siu-202627">—</b>%, MVC #<b data-draw="v" data-source="tm" data-field="rk_ft_pct_o" data-where="key=siu-202627">—</b>). Max Pikaar (7-0) anchors the rim: SIU blocks <b data-draw="v" data-source="tm" data-field="blk_pct" data-where="key=siu-202627">—</b>% of opponent two-point attempts (MVC #<b data-draw="v" data-source="tm" data-field="rk_blk_pct" data-where="key=siu-202627">—</b>). But the defense creates almost nothing: steal rate <b data-draw="v" data-source="tm" data-field="stl_pct" data-where="key=siu-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_stl_pct" data-where="key=siu-202627">—</b>) and forced turnover rate <b data-draw="v" data-source="tm" data-field="tov_d" data-where="key=siu-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_tov_d" data-where="key=siu-202627">—</b>).</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>Haynes-centric</li><li>More threes</li><li>Elite FT shooting</li><li>Rim protection</li><li>No ball pressure</li></ul>
+    </article>
+    <article class="sr-card" id="siu-keys">
+      <h3 class="sr-h3">Statistical keys to beat them</h3>
+      <ol class="sr-keys"><li><strong>Make Haynes work without fouling.</strong> <b data-draw="v" data-source="pm" data-field="fta" data-where="key=siu|Jalen Haynes">—</b> free-throw attempts per game at <b data-draw="v" data-source="pm" data-field="ft_pct" data-where="key=siu|Jalen Haynes">—</b>%: show early help and get the ball out of his hands.</li><li><strong>Don't send them to the line.</strong> <b data-draw="v" data-source="tm" data-field="ft_pct_o" data-where="key=siu-202627">—</b>% team free-throw shooting.</li><li><strong>Be patient, then attack Pikaar's space.</strong> SIU forces turnovers on only <b data-draw="v" data-source="tm" data-field="tov_d" data-where="key=siu-202627">—</b>% of possessions, so there is no need to rush. Pull Pikaar away from the rim (pick-and-pop, drag screens) before driving: block rate <b data-draw="v" data-source="tm" data-field="blk_pct" data-where="key=siu-202627">—</b>%.</li><li><strong>Contest the threes.</strong> <b data-draw="v" data-source="tm" data-field="fg3a_rate_o" data-where="key=siu-202627">—</b>% of SIU's shots are threes, made at <b data-draw="v" data-source="tm" data-field="fg3_pct_o" data-where="key=siu-202627">—</b>%.</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="siu-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>Southern Illinois 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>Southern Illinois 2025-26</li>
+      <li><span class="sr-key sr-key-brad"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="siu" data-source="tm"></div>
+  </article>
+  <article class="sr-card sr-size-card">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. "vs Bradley" = inches taller (+) or shorter (&minus;) than Bradley's same group, minutes-weighted.</p>
+    <p class="sr-prose">Rotation height <b data-draw="sz" data-col="mw_ht">—</b> (MVC #<b data-draw="sz" data-col="rk_mw">—</b> of 11) · Bradley <b data-draw="sz" data-col="mw_ht" data-team="bra">—</b> · Tallest: <b data-draw="sz" data-col="tallest">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_bra">vs Bradley (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="siu-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="siu" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="siu-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="siu-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="siu">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="siu"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="siu-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="siu"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section class="sr-page" id="inst" hidden aria-labelledby="inst-h">
+  <header class="sr-team-head" id="inst-head">
+    <p class="sr-kicker">Opponent 6 of 10 · vs Bradley: Tue, Jan 12 · away &nbsp;|&nbsp; Wed, Feb 24 · home</p>
+    <h2 class="sr-h2" id="inst-h">Indiana State Sycamores</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Coach Matthew Graves · <a class="sr-link" href="https://gosycamores.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="inst-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=inst-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=inst-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=inst-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=inst-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=inst-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=inst-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=inst-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=inst-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=inst-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=inst-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=inst-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=inst-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=inst-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=inst-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=inst-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=inst">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=inst" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=inst-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="inst-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">A one-guard show. Karmani Gregory carries <b data-draw="v" data-source="pm" data-field="usg" data-where="key=inst|Karmani Gregory">—</b>% usage: <b data-draw="v" data-source="pm" data-field="pts" data-where="key=inst|Karmani Gregory">—</b> ppg, <b data-draw="v" data-source="pm" data-field="ast" data-where="key=inst|Karmani Gregory">—</b> assists and <b data-draw="v" data-source="pm" data-field="fta" data-where="key=inst|Karmani Gregory">—</b> free-throw attempts per game. None of last season's top six in minutes are back. The Sycamores protect the ball (<b data-draw="v" data-source="tm" data-field="tov_o" data-where="key=inst-202627">—</b>% turnover rate, MVC #<b data-draw="v" data-source="tm" data-field="rk_tov_o" data-where="key=inst-202627">—</b>) but do not chase offensive rebounds (<b data-draw="v" data-source="tm" data-field="orb_o" data-where="key=inst-202627">—</b>%, MVC #<b data-draw="v" data-source="tm" data-field="rk_orb_o" data-where="key=inst-202627">—</b>). On defense they foul: opponents' FT rate is <b data-draw="v" data-source="tm" data-field="ftr_d" data-where="key=inst-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_ftr_d" data-where="key=inst-202627">—</b>). <b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=inst">—</b> against Division I so far.</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>Gregory ball screens</li><li>Ball-secure</li><li>No offensive glass</li><li>Fouls on defense</li></ul>
+    </article>
+    <article class="sr-card" id="inst-keys">
+      <h3 class="sr-h3">Statistical keys to beat them</h3>
+      <ol class="sr-keys"><li><strong>Make someone other than Gregory beat you.</strong> Crowd him, but no fouls: <b data-draw="v" data-source="pm" data-field="fta" data-where="key=inst|Karmani Gregory">—</b> free-throw attempts per game.</li><li><strong>One box-out ends the possession.</strong> They reclaim only <b data-draw="v" data-source="tm" data-field="orb_o" data-where="key=inst-202627">—</b>% of their misses (MVC #<b data-draw="v" data-source="tm" data-field="rk_orb_o" data-where="key=inst-202627">—</b>).</li><li><strong>Attack downhill.</strong> They allow a <b data-draw="v" data-source="tm" data-field="ftr_d" data-where="key=inst-202627">—</b>% FT rate.</li><li><strong>Know the shooter.</strong> Maguire Mitchell: <b data-draw="v" data-source="pm" data-field="fg3a" data-where="key=inst|Maguire Mitchell">—</b> three-point attempts per game at <b data-draw="v" data-source="pm" data-field="fg3_pct" data-where="key=inst|Maguire Mitchell">—</b>%.</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="inst-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>Indiana State 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>Indiana State 2025-26</li>
+      <li><span class="sr-key sr-key-brad"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="inst" data-source="tm"></div>
+  </article>
+  <article class="sr-card sr-size-card">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. "vs Bradley" = inches taller (+) or shorter (&minus;) than Bradley's same group, minutes-weighted.</p>
+    <p class="sr-prose">Rotation height <b data-draw="sz" data-col="mw_ht">—</b> (MVC #<b data-draw="sz" data-col="rk_mw">—</b> of 11) · Bradley <b data-draw="sz" data-col="mw_ht" data-team="bra">—</b> · Tallest: <b data-draw="sz" data-col="tallest">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_bra">vs Bradley (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="inst-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="inst" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="inst-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="inst-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="inst">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="inst"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="inst-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="inst"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section class="sr-page" id="drk" hidden aria-labelledby="drk-h">
+  <header class="sr-team-head" id="drk-head">
+    <p class="sr-kicker">Opponent 7 of 10 · vs Bradley: Sat, Jan 16 · home &nbsp;|&nbsp; Fri, Feb 12 · away</p>
+    <h2 class="sr-h2" id="drk-h">Drake Bulldogs</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Coach Eric Henderson (2nd season; previously South Dakota State) · <a class="sr-link" href="https://godrakebulldogs.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="drk-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=drk-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=drk-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=drk-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=drk-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=drk-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=drk-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=drk-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=drk-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=drk-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=drk-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=drk-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=drk-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=drk-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=drk-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=drk-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=drk">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=drk" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=drk-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="drk-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">Rebuilt through the portal (Carroll, Kindell, Oldham, Burns) and much more physical: Drake leads the MVC in offensive rebound rate (<b data-draw="v" data-source="tm" data-field="orb_o" data-where="key=drk-202627">—</b>%, MVC #<b data-draw="v" data-source="tm" data-field="rk_orb_o" data-where="key=drk-202627">—</b>) and is near the top in FT rate (<b data-draw="v" data-source="tm" data-field="ftr_o" data-where="key=drk-202627">—</b>%, MVC #<b data-draw="v" data-source="tm" data-field="rk_ftr_o" data-where="key=drk-202627">—</b>). Jon Carroll is the hub: <b data-draw="v" data-source="pm" data-field="pts" data-where="key=drk|Jon Carroll">—</b> ppg, <b data-draw="v" data-source="pm" data-field="fta" data-where="key=drk|Jon Carroll">—</b> free-throw attempts and <b data-draw="v" data-source="pm" data-field="orb" data-where="key=drk|Jon Carroll">—</b> offensive rebounds per game, almost no threes. On defense they gamble: steal rate <b data-draw="v" data-source="tm" data-field="stl_pct" data-where="key=drk-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_stl_pct" data-where="key=drk-202627">—</b>), turnovers on <b data-draw="v" data-source="tm" data-field="tov_d" data-where="key=drk-202627">—</b>% of possessions, but they foul (opponent FT rate <b data-draw="v" data-source="tm" data-field="ftr_d" data-where="key=drk-202627">—</b>%) and give up <b data-draw="v" data-source="tm" data-field="fg2_pct_d" data-where="key=drk-202627">—</b>% on twos (MVC #<b data-draw="v" data-source="tm" data-field="rk_fg2_pct_d" data-where="key=drk-202627">—</b>).</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>Offensive glass</li><li>Paint &amp; foul pressure</li><li>Gambling defense</li><li>Soft interior D</li><li>Portal rebuild</li></ul>
+    </article>
+    <article class="sr-card" id="drk-keys">
+      <h3 class="sr-h3">Statistical keys to beat them</h3>
+      <ol class="sr-keys"><li><strong>Body Carroll before the shot goes up.</strong> <b data-draw="v" data-source="pm" data-field="orb" data-where="key=drk|Jon Carroll">—</b> offensive rebounds and <b data-draw="v" data-source="pm" data-field="fta" data-where="key=drk|Jon Carroll">—</b> free-throw attempts per game: hit-and-get, no reach fouls.</li><li><strong>Value the ball against their hands.</strong> Steal rate <b data-draw="v" data-source="tm" data-field="stl_pct" data-where="key=drk-202627">—</b>% (MVC #<b data-draw="v" data-source="tm" data-field="rk_stl_pct" data-where="key=drk-202627">—</b>).</li><li><strong>Attack the paint.</strong> Opponents make <b data-draw="v" data-source="tm" data-field="fg2_pct_d" data-where="key=drk-202627">—</b>% of their twos against Drake.</li><li><strong>Know the shooters.</strong> Drake shoots <b data-draw="v" data-source="tm" data-field="fg3_pct_o" data-where="key=drk-202627">—</b>% from three as a team; Dre Kindell is at <b data-draw="v" data-source="pm" data-field="fg3_pct" data-where="key=drk|Dre Kindell">—</b>% and Owen Larson takes <b data-draw="v" data-source="pm" data-field="fg3a" data-where="key=drk|Owen Larson">—</b> attempts per game.</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="drk-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>Drake 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>Drake 2025-26</li>
+      <li><span class="sr-key sr-key-brad"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="drk" data-source="tm"></div>
+  </article>
+  <article class="sr-card sr-size-card">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. "vs Bradley" = inches taller (+) or shorter (&minus;) than Bradley's same group, minutes-weighted.</p>
+    <p class="sr-prose">Rotation height <b data-draw="sz" data-col="mw_ht">—</b> (MVC #<b data-draw="sz" data-col="rk_mw">—</b> of 11) · Bradley <b data-draw="sz" data-col="mw_ht" data-team="bra">—</b> · Tallest: <b data-draw="sz" data-col="tallest">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_bra">vs Bradley (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="drk-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="drk" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="drk-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="drk-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="drk">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="drk"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="drk-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="drk"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section class="sr-page" id="uic" hidden aria-labelledby="uic-h">
+  <header class="sr-team-head" id="uic-head">
+    <p class="sr-kicker">Opponent 8 of 10 · vs Bradley: Tue, Jan 19 · away &nbsp;|&nbsp; Sat, Feb 6 · home</p>
+    <h2 class="sr-h2" id="uic-h">UIC Flames</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Coach Rob Ehsan (3rd season; 2026 NIT) · <a class="sr-link" href="https://uicflames.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="uic-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=uic-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=uic-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=uic-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=uic-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=uic-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=uic-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=uic-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=uic-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=uic-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=uic-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=uic-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=uic-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=uic-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=uic-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=uic-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=uic">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=uic" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=uic-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="uic-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">The slowest opponent on the schedule (<b data-draw="v" data-source="tm" data-field="pace40" data-where="key=uic-202627">—</b> possessions per 40, MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=uic-202627">—</b>) and a defense built on hands and discipline: UIC forces turnovers on <b data-draw="v" data-source="tm" data-field="tov_d" data-where="key=uic-202627">—</b>% of possessions (MVC #<b data-draw="v" data-source="tm" data-field="rk_tov_d" data-where="key=uic-202627">—</b>), steals it on <b data-draw="v" data-source="tm" data-field="stl_pct" data-where="key=uic-202627">—</b>%, and almost never fouls (opponent FT rate <b data-draw="v" data-source="tm" data-field="ftr_d" data-where="key=uic-202627">—</b>%, MVC #<b data-draw="v" data-source="tm" data-field="rk_ftr_d" data-where="key=uic-202627">—</b>). The trade-off is the three: opponents take <b data-draw="v" data-source="tm" data-field="fg3a_rate_d" data-where="key=uic-202627">—</b>% of their shots from deep (MVC #<b data-draw="v" data-source="tm" data-field="rk_fg3a_rate_d" data-where="key=uic-202627">—</b>). Offensively they attack the paint and the line (FT rate <b data-draw="v" data-source="tm" data-field="ftr_o" data-where="key=uic-202627">—</b>%) more than they shoot it (<b data-draw="v" data-source="tm" data-field="fg3a_rate_o" data-where="key=uic-202627">—</b>% of shots from three). Andy Johnson, UIC's minutes leader as a freshman last season, is on the roster but has not played yet.</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>Slow tempo</li><li>Turnover-forcing defense</li><li>No fouls</li><li>Concedes threes</li><li>Paint attack</li></ul>
+    </article>
+    <article class="sr-card" id="uic-keys">
+      <h3 class="sr-h3">Statistical keys to beat them</h3>
+      <ol class="sr-keys"><li><strong>Protect the ball.</strong> Forced turnover rate <b data-draw="v" data-source="tm" data-field="tov_d" data-where="key=uic-202627">—</b>%: simple reads, two-hand passes, no telegraphed entries.</li><li><strong>Be ready to shoot.</strong> UIC gives up threes (<b data-draw="v" data-source="tm" data-field="fg3a_rate_d" data-where="key=uic-202627">—</b>% of opponent shots); Bradley takes <b data-draw="v" data-source="tm" data-field="fg3a_rate_o" data-where="key=bra-202627">—</b>% of its shots from three, so this game is won or lost on making them.</li><li><strong>Expect no free points.</strong> Opponent FT rate <b data-draw="v" data-source="tm" data-field="ftr_d" data-where="key=uic-202627">—</b>%: getting to the bonus will be hard.</li><li><strong>Wall off the paint.</strong> Rashund Washington Jr. (<b data-draw="v" data-source="pm" data-field="fta" data-where="key=uic|Rashund Washington Jr.">—</b> free-throw attempts per game) and Mekhi Lowery (<b data-draw="v" data-source="pm" data-field="orb" data-where="key=uic|Mekhi Lowery">—</b> offensive rebounds) do their work inside; UIC shoots <b data-draw="v" data-source="tm" data-field="fg3_pct_o" data-where="key=uic-202627">—</b>% from three.</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="uic-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>UIC 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>UIC 2025-26</li>
+      <li><span class="sr-key sr-key-brad"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="uic" data-source="tm"></div>
+  </article>
+  <article class="sr-card sr-size-card">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. "vs Bradley" = inches taller (+) or shorter (&minus;) than Bradley's same group, minutes-weighted.</p>
+    <p class="sr-prose">Rotation height <b data-draw="sz" data-col="mw_ht">—</b> (MVC #<b data-draw="sz" data-col="rk_mw">—</b> of 11) · Bradley <b data-draw="sz" data-col="mw_ht" data-team="bra">—</b> · Tallest: <b data-draw="sz" data-col="tallest">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_bra">vs Bradley (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="uic-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="uic" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="uic-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="uic-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="uic">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="uic"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="uic-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="uic"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section class="sr-page" id="eva" hidden aria-labelledby="eva-h">
+  <header class="sr-team-head" id="eva-head">
+    <p class="sr-kicker">Opponent 9 of 10 · vs Bradley: Thu, Jan 21 · home &nbsp;|&nbsp; Wed, Feb 3 · away</p>
+    <h2 class="sr-h2" id="eva-h">Evansville Purple Aces</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Coach David Ragland · <a class="sr-link" href="https://gopurpleaces.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="eva-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=eva-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=eva-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=eva-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=eva-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=eva-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=eva-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=eva-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=eva-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=eva-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=eva-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=eva-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=eva-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=eva-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=eva-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=eva-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=eva">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=eva" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=eva-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="eva-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">Coming off a <b data-draw="v" data-source="tm" data-field="conf_record" data-where="key=eva-202526">—</b> MVC season. A perimeter team run by Bryce Quinet: <b data-draw="v" data-source="pm" data-field="mp" data-where="key=eva|Bryce Quinet">—</b> minutes, <b data-draw="v" data-source="pm" data-field="pts" data-where="key=eva|Bryce Quinet">—</b> points and <b data-draw="v" data-source="pm" data-field="ast" data-where="key=eva|Bryce Quinet">—</b> assists per game. The Aces take <b data-draw="v" data-source="tm" data-field="fg3a_rate_o" data-where="key=eva-202627">—</b>% of their shots from three (MVC #<b data-draw="v" data-source="tm" data-field="rk_fg3a_rate_o" data-where="key=eva-202627">—</b>) but rarely reach the line (FT rate <b data-draw="v" data-source="tm" data-field="ftr_o" data-where="key=eva-202627">—</b>%, MVC #<b data-draw="v" data-source="tm" data-field="rk_ftr_o" data-where="key=eva-202627">—</b>). The defense sits at the bottom of the league: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=eva-202627" data-dp="2">—</b> points allowed per possession (MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=eva-202627">—</b>), opponents shooting <b data-draw="v" data-source="tm" data-field="efg_d" data-where="key=eva-202627">—</b>% eFG (MVC #<b data-draw="v" data-source="tm" data-field="rk_efg_d" data-where="key=eva-202627">—</b>) and <b data-draw="v" data-source="tm" data-field="fg3_pct_d" data-where="key=eva-202627">—</b>% from three.</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>Quinet-centric</li><li>Jump-shooting</li><li>Little FT pressure</li><li>Leaky defense</li></ul>
+    </article>
+    <article class="sr-card" id="eva-keys">
+      <h3 class="sr-h3">Statistical keys to beat them</h3>
+      <ol class="sr-keys"><li><strong>Take away Quinet's passing.</strong> <b data-draw="v" data-source="pm" data-field="ast" data-where="key=eva|Bryce Quinet">—</b> assists per game on <b data-draw="v" data-source="pm" data-field="usg" data-where="key=eva|Bryce Quinet">—</b>% usage: hedge or trap his ball screens and make others create. He shoots <b data-draw="v" data-source="pm" data-field="fg3_pct" data-where="key=eva|Bryce Quinet">—</b>% from three: go under.</li><li><strong>Close out under control.</strong> They don't draw fouls (FT rate <b data-draw="v" data-source="tm" data-field="ftr_o" data-where="key=eva-202627">—</b>%), so a clean contest wins the possession.</li><li><strong>Move it for open looks.</strong> Opponents shoot <b data-draw="v" data-source="tm" data-field="efg_d" data-where="key=eva-202627">—</b>% eFG and <b data-draw="v" data-source="tm" data-field="fg3_pct_d" data-where="key=eva-202627">—</b>% from three against Evansville.</li><li><strong>Second option: AJ Casey.</strong> <b data-draw="v" data-source="pm" data-field="pts" data-where="key=eva|AJ Casey">—</b> ppg with <b data-draw="v" data-source="pm" data-field="tov" data-where="key=eva|AJ Casey">—</b> turnovers per game: pressure his catches.</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="eva-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>Evansville 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>Evansville 2025-26</li>
+      <li><span class="sr-key sr-key-brad"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="eva" data-source="tm"></div>
+  </article>
+  <article class="sr-card sr-size-card">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. "vs Bradley" = inches taller (+) or shorter (&minus;) than Bradley's same group, minutes-weighted.</p>
+    <p class="sr-prose">Rotation height <b data-draw="sz" data-col="mw_ht">—</b> (MVC #<b data-draw="sz" data-col="rk_mw">—</b> of 11) · Bradley <b data-draw="sz" data-col="mw_ht" data-team="bra">—</b> · Tallest: <b data-draw="sz" data-col="tallest">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_bra">vs Bradley (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="eva-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="eva" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="eva-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="eva-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="eva">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="eva"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="eva-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="eva"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section class="sr-page" id="ilst" hidden aria-labelledby="ilst-h">
+  <header class="sr-team-head" id="ilst-head">
+    <p class="sr-kicker">Opponent 10 of 10 · vs Bradley: Sun, Jan 24 · home &nbsp;|&nbsp; Sat, Feb 27 · away</p>
+    <h2 class="sr-h2" id="ilst-h">Illinois State Redbirds</h2>
+    <p class="sr-team-rec" data-draw="rec" data-source="kph"></p>
+    <p class="sr-meta">Coach Ryan Pedon (5th season; 2026 NIT semifinalist) · <a class="sr-link" href="https://goredbirds.com/sports/mens-basketball/roster" target="_blank" rel="noopener">Official roster with headshots ↗</a></p>
+  </header>
+  <div class="sr-kpis" id="ilst-kpis">
+    <div class="sr-kpi"><p class="sr-kpi-label">Possessions / game</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=ilst-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_poss_g" data-where="key=ilst-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="poss_g" data-where="key=ilst-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Pace (possessions per 40)</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="pace40" data-where="key=ilst-202627">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=ilst-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=ilst-202526">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=ilst-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=ilst-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=ilst-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Points allowed per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=ilst-202627" data-dp="2">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_d" data-where="key=ilst-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_d" data-where="key=ilst-202526" data-dp="2">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Net points per possession</p><p class="sr-kpi-val"><b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=ilst-202627" data-dp="2" data-fmt="sign">—</b></p><p class="sr-kpi-sub">MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_net" data-where="key=ilst-202627">—</b> · 2025-26: <b data-draw="v" data-source="tm" data-field="ppp_net" data-where="key=ilst-202526" data-dp="2" data-fmt="sign">—</b></p></div>
+    <div class="sr-kpi"><p class="sr-kpi-label">Record vs Division I</p><p class="sr-kpi-val"><b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=ilst">—</b></p><p class="sr-kpi-sub">Avg margin <b data-draw="v" data-source="mix" data-field="d1_margin" data-where="team_id=ilst" data-fmt="sign">—</b> · overall <b data-draw="v" data-source="tm" data-field="record" data-where="key=ilst-202627">—</b></p></div>
+  </div>
+  <div class="sr-grid2">
+    <article class="sr-card" id="ilst-identity">
+      <h3 class="sr-h3">Team identity</h3>
+      <p class="sr-prose">The most efficient offense in the league so far (<b data-draw="v" data-source="tm" data-field="ppp_o" data-where="key=ilst-202627" data-dp="2">—</b> points per possession, MVC #<b data-draw="v" data-source="tm" data-field="rk_ppp_o" data-where="key=ilst-202627">—</b>), but <b data-draw="v" data-source="mix" data-field="d1_record" data-where="team_id=ilst">—</b> against Division I, with <b data-draw="v" data-source="mix" data-field="non_d1" data-where="team_id=ilst" data-dp="0">—</b> blowouts of non-Division I teams inflating the numbers. Deliberate pace (<b data-draw="v" data-source="tm" data-field="pace40" data-where="key=ilst-202627">—</b>, MVC #<b data-draw="v" data-source="tm" data-field="rk_pace40" data-where="key=ilst-202627">—</b>), spacing and ball movement: <b data-draw="v" data-source="tm" data-field="fg3a_rate_o" data-where="key=ilst-202627">—</b>% of shots from three (MVC #<b data-draw="v" data-source="tm" data-field="rk_fg3a_rate_o" data-where="key=ilst-202627">—</b>) and <b data-draw="v" data-source="tm" data-field="ast_rate_o" data-where="key=ilst-202627">—</b>% of baskets assisted (MVC #<b data-draw="v" data-source="tm" data-field="rk_ast_rate_o" data-where="key=ilst-202627">—</b>). Chase Walker (two-time All-MVC first team) does his damage in <b data-draw="v" data-source="pm" data-field="mp" data-where="key=ilst|Chase Walker">—</b> minutes a game, with <b data-draw="v" data-source="pm" data-field="fta" data-where="key=ilst|Chase Walker">—</b> free-throw attempts. Demarion Burch (ex-Bradley) is in the rotation.</p>
+      <ul class="sr-tags" aria-label="Identity tags"><li>Spacing / volume threes</li><li>Ball movement</li><li>Walker post touches</li><li>Slow tempo</li></ul>
+    </article>
+    <article class="sr-card" id="ilst-keys">
+      <h3 class="sr-h3">Statistical keys to beat them</h3>
+      <ol class="sr-keys"><li><strong>Take away the three.</strong> <b data-draw="v" data-source="tm" data-field="fg3a_rate_o" data-where="key=ilst-202627">—</b>% of their shots come from deep. Johnny Kinziger (<b data-draw="v" data-source="pm" data-field="fg3a" data-where="key=ilst|Johnny Kinziger">—</b> attempts at <b data-draw="v" data-source="pm" data-field="fg3_pct" data-where="key=ilst|Johnny Kinziger">—</b>%) and Mason Klabo (<b data-draw="v" data-source="pm" data-field="fg3_pct" data-where="key=ilst|Mason Klabo">—</b>%): no help off shooters.</li><li><strong>Keep Walker off the line.</strong> <b data-draw="v" data-source="pm" data-field="fta" data-where="key=ilst|Chase Walker">—</b> free-throw attempts in <b data-draw="v" data-source="pm" data-field="mp" data-where="key=ilst|Chase Walker">—</b> minutes: front the post, early help from the baseline.</li><li><strong>Win the turnover battle.</strong> ISU forces turnovers on only <b data-draw="v" data-source="tm" data-field="tov_d" data-where="key=ilst-202627">—</b>% of possessions (MVC #<b data-draw="v" data-source="tm" data-field="rk_tov_d" data-where="key=ilst-202627">—</b>); Bradley's own turnover rate (<b data-draw="v" data-source="tm" data-field="tov_o" data-where="key=bra-202627">—</b>%) is the lever.</li><li><strong>Every possession counts.</strong> Both teams play slow (ISU <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=ilst-202627">—</b>, Bradley <b data-draw="v" data-source="tm" data-field="pace40" data-where="key=bra-202627">—</b>), so the half-court shot profile decides it.</li></ol>
+    </article>
+  </div>
+  <article class="sr-card" id="ilst-ff">
+    <h3 class="sr-h3">Four factors and style against the MVC</h3>
+    <p class="sr-note">Each line holds the 11 MVC teams (2026-27). Offense and defense lines run toward <em>better</em> on the right; style lines run low to high.</p>
+    <ul class="sr-legend" aria-hidden="true">
+      <li><span class="sr-key sr-key-team"></span>Illinois State 2026-27</li>
+      <li><span class="sr-key sr-key-prev"></span>Illinois State 2025-26</li>
+      <li><span class="sr-key sr-key-brad"></span>Bradley 2026-27</li>
+      <li><span class="sr-key sr-key-other"></span>Other MVC teams</li>
+      <li><span class="sr-key sr-key-avg"></span>MVC average</li>
+    </ul>
+    <div class="sr-ff" data-draw="ff" data-team="ilst" data-source="tm"></div>
+  </article>
+  <article class="sr-card sr-size-card">
+    <h3 class="sr-h3">Size by position</h3>
+    <p class="sr-note">Listed heights of players who have played. Rotation height weights each player by minutes played. Groups follow the listed position: G = guards, G-F/F-G = wings, F = forwards, F-C/C = bigs. "vs Bradley" = inches taller (+) or shorter (&minus;) than Bradley's same group, minutes-weighted.</p>
+    <p class="sr-prose">Rotation height <b data-draw="sz" data-col="mw_ht">—</b> (MVC #<b data-draw="sz" data-col="rk_mw">—</b> of 11) · Bradley <b data-draw="sz" data-col="mw_ht" data-team="bra">—</b> · Tallest: <b data-draw="sz" data-col="tallest">—</b></p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-size" data-source="size" data-row-key="key">
+        <thead><tr><th data-field="group">Group</th><th data-field="players">Players</th><th data-field="avg_ht">Avg height</th><th data-field="mw_ht">Minutes-weighted</th><th data-field="min_share">Share of minutes %</th><th data-field="vs_bra">vs Bradley (in)</th><th data-field="tallest">Tallest</th></tr></thead>
+        <tbody data-draw="size"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="ilst-kp">
+    <h3 class="sr-h3">National view · KenPom</h3>
+    <p class="sr-note">KenPom adjusts every result for the opponent's strength and where the game was played, so teams with very different schedules can be compared.</p>
+    <div class="sr-kp" data-draw="kp" data-team="ilst" data-source="kenpom"></div>
+  </article>
+  <div class="sr-instat" id="ilst-instat" data-draw="instat" data-source="it"></div>
+  <article class="sr-card" id="ilst-players">
+    <h3 class="sr-h3">Players · 2026-27 per game</h3>
+    <p class="sr-note">Sorted by minutes; click a column to sort. Dimmed rows have played two games or fewer. Role tags are worked out from the numbers (rules in the method notes).</p>
+    <div class="sr-scroll">
+      <table class="sr-table sr-roster" data-source="pm" data-row-key="key" data-team="ilst">
+        <thead><tr><th data-field="player">Player</th><th data-field="class">Cl</th><th data-field="pos">Pos</th><th data-field="ht">Ht</th><th data-field="g">G</th><th data-field="gs">GS</th><th data-field="mp">MPG</th><th data-field="pts">PPG</th><th data-field="trb">RPG</th><th data-field="orb">ORB</th><th data-field="ast">APG</th><th data-field="tov">TOV</th><th data-field="stl">STL</th><th data-field="blk">BLK</th><th data-field="fgm_a">FGM-A</th><th data-field="fg_pct">FG%</th><th data-field="fg3m_a">3PM-A</th><th data-field="fg3_pct">3P%</th><th data-field="ftm_a">FTM-A</th><th data-field="ft_pct">FT%</th><th data-field="efg">eFG%</th><th data-field="ts">TS%</th><th data-field="usg">USG%</th><th data-field="tags">Role (from the numbers)</th><th data-field="note">Background</th></tr></thead>
+        <tbody data-draw="roster" data-team="ilst"></tbody>
+      </table>
+    </div>
+  </article>
+  <article class="sr-card" id="ilst-games">
+    <h3 class="sr-h3">Results so far</h3>
+    <div class="sr-scroll">
+      <table class="sr-table sr-games" data-source="gk" data-row-key="key">
+        <thead><tr><th data-field="date">Date</th><th data-field="opponent">Opponent</th><th data-field="site">Site</th><th data-field="result">W/L</th><th data-field="pts">Pts</th><th data-field="opp_pts">Opp</th><th data-field="non_d1">Level</th><th data-field="kp_rk" title="Opponent's current KenPom national rank, of 365">Opp. KenPom</th></tr></thead>
+        <tbody data-draw="games" data-team="ilst"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+  <details class="sr-method" id="method">
+    <summary>Method notes, definitions and sources</summary>
+    <div class="sr-prose">
+      <p><strong>Possessions.</strong> Tactical formula FGA − OREB + TOV + 0.44 × FTA for each side, averaged between the team and its opponents. <strong>Pace</strong> = possessions × 40 ÷ game minutes (team minutes ÷ 5, overtime included), so a 45-minute game counts as 45 minutes. The <strong>0.475 version</strong> swaps the free-throw weight for the college calibration Sports-Reference uses.</p>
+      <p><strong>Four factors.</strong> eFG% = (FG + 0.5 × 3P) ÷ FGA. TO% = turnovers ÷ possessions. OR% = OREB ÷ (OREB + opponent DREB). FT rate = FTA ÷ FGA. Defensive versions use what opponents did. Team rebound totals include team rebounds.</p>
+      <p><strong>Players.</strong> TS% = PTS ÷ (2 × (FGA + 0.44 × FTA)). USG% = share of team plays (FGA + 0.44 × FTA + TOV) a player uses while on the floor. Role tags: primary scorer (team-high points or usage ≥ 27%), lead playmaker (team-high assists, ≥ 2.5), volume 3s (≥ 5 attempts), shooter (≥ 2 attempts at ≥ 38%), gets to the line (≥ 4 FTA and FT rate ≥ 45%), offensive glass (≥ 2 OREB), rim protector (≥ 1.2 BLK), ball pressure (≥ 1.7 STL), non-shooter (15+ minutes, ≤ 0.3 three-point attempts), turnover risk (≥ 2.5 TOV or turnovers on ≥ 25% of plays).</p>
+      <p><strong>Size.</strong> Heights are the listed heights from school rosters (as carried by Sports-Reference), which tend to run generous. Only players who have appeared count. Rotation height weights each player by total minutes. Position groups follow the listed position (G, G-F/F-G, F, F-C/C), which is coarse: a 7-footer listed F counts as a forward.</p>
+      <p><strong>Colors.</strong> The overview follows the Bradley Athletics brand guide (Bradley Red, Kaboom Gray). Each opponent's section uses that school's published athletics colors.</p>
+      <p><strong>Ranks</strong> are among the 11 MVC teams in the same season; #1 is best (fastest for pace, most threes for 3PA rate).</p>
+      <p><strong>KenPom.</strong> National ratings from the KenPom API (kenpom.com), pulled by a Make scenario into Google Drive and loaded here. They adjust each game for opponent strength and location; ranks are among the 365 Division I teams. Each team's scouting-report table follows the kenpom.com team page: rank 1 = best, or highest/longest on the style rows (tempo, possession length, 3PA/FGA, assisted), and the D-I average is the plain average of the 365 teams. Point distribution (share of points from threes, twos and free throws) is worked out from the shooting rows: it matches kenpom.com to 0.1, and a rank can differ by one. 2-foul participation is not part of the KenPom data feed. KenPom leaves out games against non-Division I teams except in the win-loss record. On the block and steal rows, offense = the team's own 2-point attempts blocked and possessions lost to steals; defense = the blocks and steals it makes. "Opp. KenPom" in each results table is the opponent's rank today, not on the day of the game.</p>
+      <p><strong>InStat tracking.</strong> Built from two XML exports per game: Actions (every category, grouped by player, both teams) and Possessions. Possessions are rebuilt from the event sequence: one ends on a made field goal, the last made free throw of a trip, a turnover or steal, or a defensive rebound. InStat's possession clips are kept only as a cross-check, because they start a new clip at every stoppage. Team turnovers = InStat turnovers + opponent steals. Minutes come from the shift records; each game is checked so the points match the score and the minutes total 5 × 40. A play is a shot attempt, a shooting foul drawn or a bonus free-throw trip; its points include the free throws that followed. Play type, side, shot type, drive direction and contested tags are InStat's own coding. Shot zones use InStat's shot location: rim = layups, dunks, tip-ins and alley-oops; corner 3 = threes taken within about 4 m of the baseline. On the shot charts the basket is at the top and the offense's left is on the left. A dot is moved to the correct side of the arc when its location disagrees with the 2- or 3-point tag. Seconds per possession leaves out possessions with no recorded action. The Division I view keeps only official games against Division I teams; the level comes from the official results, or for a game played after the last results pull, from the note sent with the files. Cross-check against Sports-Reference (Belmont's six official games through Nov 23; Murray State's seven through Nov 20; Bradley's seven through Nov 21; Southern Illinois's, Northern Iowa's and Illinois State's seven through Nov 23; Evansville's six and UIC's six through Nov 22; Drake's six through Nov 21; Valparaiso's six through Nov 22, including a double overtime; Indiana State's official totals include the Earlham game, which has no InStat export, so only points can be checked there, and they match once Earlham's score is taken out): InStat matches on points and made field goals, and on made threes and made free throws except one opponent three in UIC's games logged as a two plus a free throw; it is within two on free-throw attempts and within three on blocks and fouls. Field-goal attempts differ by six or fewer per team, rebounds are lower (team rebounds are not credited to a player), assist counts differ from the official ones (from 14% fewer to 22% more depending on the team, so compare assists only within InStat), steals match within three except Valparaiso's opponents' (five fewer over six games), Illinois State's opponents' (four fewer over seven games) and Murray State's (eight more over seven games), and turnovers run up to about one lower per team per game, 1.3 for Valparaiso and for Murray State's opponents (team turnovers such as shot-clock violations are not always tagged). When a team is left with fewer than five players because an outgoing shift ends before its replacement's tagged entry, the outgoing shift is carried to the substitution. Heaves taken beyond the drawn half court are placed at its edge; the tooltip gives the real distance.</p>
+      <p><strong>Scouting aids (InStat).</strong> <em>How to guard him*</em> applies fixed rules to InStat's tags, only above a minimum sample, and every key is to check on video. Drives: 8 or more tagged drives with 70% or more one way = force him the other way. Pull-up threes (threes from ball screens, isolations and catch-and-drive plays): 8 or more attempts at 35% or better = go over screens; at 25% or worse = go under. Catch-and-shoot threes: 8 or more at 40% or better = run him off the line; 10 or more at 20% or worse = help off on the catch. Fewer than 0.6 threes per 40 minutes (60+ minutes) = sag off. Sprint back = 30% or more of his plays (15+) in transition. Box out = 4+ offensive rebounds per 40. Attack him = 5+ fouls per 40. Pressure him = 4.5+ turnovers per 40. Free throws (including bonus trips): 8 or more attempts under 60% = foul him late; 10 or more at 85% or better = don't foul. Per-40 rules need 60+ minutes; at most four keys per player. Hovering a key shows the numbers behind it. Main play types show each player's three most frequent InStat play types as grey capsules, each with its share of his plays. <em>When and how they score</em>: each possession is placed by the time of its first shot (or turnover) from the start of the possession, and by how the previous possession ended (missed shot, turnover, made basket, free throws); possessions that open a half are left out. Second chances: offensive rebounds per 100 possessions, and the points scored after the first offensive rebound of a possession (the plays that follow its first miss), per offensive rebound. MVC = the 11 MVC teams combined. <em>Games to watch</em>: each InStat game's profile (pace, share of possessions ending in the first 10 seconds, turnover rate, three-point attempt rate, rim attempts, free-throw rate, share of ball-screen, transition, post-up, catch-and-shoot and isolation plays, and the opponent's three-point rate, rim attempts and turnovers) is compared with the team's average over the games in view, each difference measured against how much MVC teams' games usually vary; games come in order of closeness, those decided by 20 points or more move down a little, and the top three are marked. Opp. like Bradley compares the opponent's KenPom tempo, three-point attempt rate and average height with Bradley's: High = among the 20% of Division I teams closest to Bradley's style, Medium = the next 40%, Low = the rest. <em>Game detail</em>: clicking a game in the InStat tables opens its score by half, a game-flow chart (score margin after each possession), both box scores (minutes, rebounds, assists, turnovers, steals, blocks and fouls from InStat's player records; points and shooting from the plays), play types and shot charts.</p>
+      <p><strong>Sources.</strong> Sports-Reference college basketball team pages (team and opponent totals, rosters, per-game stats, results), retrieved Nov 23, 2026 and refreshed Nov 24 (games through Nov 23); school athletics releases for coaching changes and transfers. Player photos are on each team's official roster page (linked in its header).</p>
+    </div>
+  </details>
+</div>
+<p class="site-foot" id="site-foot">Sources: Sports-Reference, KenPom, InStat. Updated automatically every morning.</p>
+<script src="vendor/d3.v7.min.js?v=07b77033"></script>
+<script src="runtime.js?v=07b77033"></script>
+<script src="calcs.js?v=07b77033"></script>
+<script src="app.js?v=07b77033"></script>
+<script src="export.js?v=07b77033"></script>
+<script>SITE.boot();</script>
+</body>
+</html>
