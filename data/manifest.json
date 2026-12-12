@@ -1,0 +1,19 @@
+{
+ "version": "20261212T145028Z",
+ "built_at": "2026-12-12T14:50:28Z",
+ "kenpom": {
+  "file": "kenpom_2026-12-12.json",
+  "data_through": "Friday, December 11",
+  "pulled_at": "2026-12-12T13:00:05.617Z"
+ },
+ "instat": {
+  "games": 116,
+  "latest_game": "2026-12-10"
+ },
+ "sportsref": {
+  "retrieved": "2026-11-23, refreshed 2026-11-24 and daily since 2026-12-02 (last read Sat Dec 12; games through Nov 24 - Dec 11)"
+ },
+ "photos": {
+  "missing": []
+ }
+}

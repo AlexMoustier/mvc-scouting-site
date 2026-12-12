@@ -1,0 +1,1330 @@
+{
+ "rows": [
+  {
+   "key": "bel|aleksa ristic",
+   "team_id": "bel",
+   "player": "Aleksa Ristic",
+   "num": "4",
+   "src": "img/players/bel/aleksa-ristic.webp",
+   "card": "img/players/bel/card/aleksa-ristic.webp"
+  },
+  {
+   "key": "bel|charlie gersmehl",
+   "team_id": "bel",
+   "player": "Charlie Gersmehl",
+   "num": "23",
+   "src": "img/players/bel/charlie-gersmehl.webp",
+   "card": "img/players/bel/card/charlie-gersmehl.webp"
+  },
+  {
+   "key": "bel|cooper haynes",
+   "team_id": "bel",
+   "player": "Cooper Haynes",
+   "num": "13",
+   "src": "img/players/bel/cooper-haynes.webp",
+   "card": "img/players/bel/card/cooper-haynes.webp"
+  },
+  {
+   "key": "bel|cooper knowles",
+   "team_id": "bel",
+   "player": "Cooper Knowles",
+   "num": "22",
+   "src": "img/players/bel/cooper-knowles.webp",
+   "card": "img/players/bel/card/cooper-knowles.webp"
+  },
+  {
+   "key": "bel|eli brown",
+   "team_id": "bel",
+   "player": "Eli Brown",
+   "num": "8",
+   "src": "img/players/bel/eli-brown.webp",
+   "card": "img/players/bel/card/eli-brown.webp"
+  },
+  {
+   "key": "bel|eoin dillon",
+   "team_id": "bel",
+   "player": "Eoin Dillon",
+   "num": "5",
+   "src": "img/players/bel/eoin-dillon.webp",
+   "card": "img/players/bel/card/eoin-dillon.webp"
+  },
+  {
+   "key": "bel|ethan sage",
+   "team_id": "bel",
+   "player": "Ethan Sage",
+   "num": "0",
+   "src": "img/players/bel/ethan-sage.webp",
+   "card": "img/players/bel/card/ethan-sage.webp"
+  },
+  {
+   "key": "bel|graydon lemke",
+   "team_id": "bel",
+   "player": "Graydon Lemke",
+   "num": "33",
+   "src": "img/players/bel/graydon-lemke.webp",
+   "card": "img/players/bel/card/graydon-lemke.webp"
+  },
+  {
+   "key": "bel|isaiah west",
+   "team_id": "bel",
+   "player": "Isaiah West",
+   "num": "3",
+   "src": "img/players/bel/isaiah-west.webp",
+   "card": "img/players/bel/card/isaiah-west.webp"
+  },
+  {
+   "key": "bel|jabez jenkins",
+   "team_id": "bel",
+   "player": "Jabez Jenkins",
+   "num": "10",
+   "src": "img/players/bel/jabez-jenkins.webp",
+   "card": "img/players/bel/card/jabez-jenkins.webp"
+  },
+  {
+   "key": "bel|jack smiley",
+   "team_id": "bel",
+   "player": "Jack Smiley",
+   "num": "2",
+   "src": "img/players/bel/jack-smiley.webp",
+   "card": "img/players/bel/card/jack-smiley.webp"
+  },
+  {
+   "key": "bel|kayden fish",
+   "team_id": "bel",
+   "player": "Kayden Fish",
+   "num": "11",
+   "src": "img/players/bel/kayden-fish.webp",
+   "card": "img/players/bel/card/kayden-fish.webp"
+  },
+  {
+   "key": "bel|matthew zobrist",
+   "team_id": "bel",
+   "player": "Matthew Zobrist",
+   "num": "1",
+   "src": "img/players/bel/matthew-zobrist.webp",
+   "card": "img/players/bel/card/matthew-zobrist.webp"
+  },
+  {
+   "key": "bel|vincent neugebauer",
+   "team_id": "bel",
+   "player": "Vincent Neugebauer",
+   "num": "9",
+   "src": "img/players/bel/vincent-neugebauer.webp",
+   "card": "img/players/bel/card/vincent-neugebauer.webp"
+  },
+  {
+   "key": "bra|ben thornbrue",
+   "team_id": "bra",
+   "player": "Ben Thornbrue",
+   "num": "4",
+   "src": "img/players/bra/ben-thornbrue.webp",
+   "card": "img/players/bra/card/ben-thornbrue.webp"
+  },
+  {
+   "key": "bra|dietrich richardson",
+   "team_id": "bra",
+   "player": "Dietrich Richardson",
+   "num": "1",
+   "src": "img/players/bra/dietrich-richardson.webp",
+   "card": "img/players/bra/card/dietrich-richardson.webp"
+  },
+  {
+   "key": "bra|dimitrije pavlovic",
+   "team_id": "bra",
+   "player": "Dimitrije Pavlovic",
+   "num": "8",
+   "src": "img/players/bra/dimitrije-pavlovic.webp",
+   "card": "img/players/bra/card/dimitrije-pavlovic.webp"
+  },
+  {
+   "key": "bra|georgi gerganov",
+   "team_id": "bra",
+   "player": "Georgi Gerganov",
+   "num": "77",
+   "src": "img/players/bra/georgi-gerganov.webp",
+   "card": "img/players/bra/card/georgi-gerganov.webp"
+  },
+  {
+   "key": "bra|gus rugaard",
+   "team_id": "bra",
+   "player": "Gus Rugaard",
+   "num": "23",
+   "src": "img/players/bra/gus-rugaard.webp",
+   "card": "img/players/bra/card/gus-rugaard.webp"
+  },
+  {
+   "key": "bra|gustavo guimaraes",
+   "team_id": "bra",
+   "player": "Gustavo Guimarães",
+   "num": "17",
+   "src": "img/players/bra/gustavo-guimaraes.webp",
+   "card": "img/players/bra/card/gustavo-guimaraes.webp"
+  },
+  {
+   "key": "bra|jackson seastrunk",
+   "team_id": "bra",
+   "player": "Jackson Seastrunk",
+   "num": "5",
+   "src": "img/players/bra/jackson-seastrunk.webp",
+   "card": "img/players/bra/card/jackson-seastrunk.webp"
+  },
+  {
+   "key": "bra|josh ibukunoluwa",
+   "team_id": "bra",
+   "player": "Josh Ibukunoluwa",
+   "num": "19",
+   "src": "img/players/bra/josh-ibukunoluwa.webp",
+   "card": "img/players/bra/card/josh-ibukunoluwa.webp"
+  },
+  {
+   "key": "bra|kyle grill",
+   "team_id": "bra",
+   "player": "Kyle Grill",
+   "num": "2",
+   "src": "img/players/bra/kyle-grill.webp",
+   "card": "img/players/bra/card/kyle-grill.webp"
+  },
+  {
+   "key": "bra|max gaspa",
+   "team_id": "bra",
+   "player": "Max Gaspà",
+   "num": "6",
+   "src": "img/players/bra/max-gaspa.webp",
+   "card": "img/players/bra/card/max-gaspa.webp"
+  },
+  {
+   "key": "bra|noah williams",
+   "team_id": "bra",
+   "player": "Noah Williams",
+   "num": "0",
+   "src": "img/players/bra/noah-williams.webp",
+   "card": "img/players/bra/card/noah-williams.webp"
+  },
+  {
+   "key": "bra|race kowalczyk",
+   "team_id": "bra",
+   "player": "Race Kowalczyk",
+   "num": "24",
+   "src": "img/players/bra/race-kowalczyk.webp",
+   "card": "img/players/bra/card/race-kowalczyk.webp"
+  },
+  {
+   "key": "bra|timoty van der knaap",
+   "team_id": "bra",
+   "player": "Timoty van der Knaap",
+   "num": "10",
+   "src": "img/players/bra/timoty-van-der-knaap.webp",
+   "card": "img/players/bra/card/timoty-van-der-knaap.webp"
+  },
+  {
+   "key": "bra|trevon payton",
+   "team_id": "bra",
+   "player": "Trevon Payton",
+   "num": "20",
+   "src": "img/players/bra/trevon-payton.webp",
+   "card": "img/players/bra/card/trevon-payton.webp"
+  },
+  {
+   "key": "bra|xander alarie",
+   "team_id": "bra",
+   "player": "Xander Alarie",
+   "num": "3",
+   "src": "img/players/bra/xander-alarie.webp",
+   "card": "img/players/bra/card/xander-alarie.webp"
+  },
+  {
+   "key": "drk|andrew alia",
+   "team_id": "drk",
+   "player": "Andrew Alia",
+   "num": "21",
+   "src": "img/players/drk/andrew-alia.webp",
+   "card": "img/players/drk/card/andrew-alia.webp"
+  },
+  {
+   "key": "drk|bryson bahl",
+   "team_id": "drk",
+   "player": "Bryson Bahl",
+   "num": "20",
+   "src": "img/players/drk/bryson-bahl.webp",
+   "card": "img/players/drk/card/bryson-bahl.webp"
+  },
+  {
+   "key": "drk|dothan ijadimbola",
+   "team_id": "drk",
+   "player": "Dothan Ijadimbola",
+   "num": "0",
+   "src": "img/players/drk/dothan-ijadimbola.webp",
+   "card": "img/players/drk/card/dothan-ijadimbola.webp"
+  },
+  {
+   "key": "drk|dre kindell",
+   "team_id": "drk",
+   "player": "Dre Kindell",
+   "num": "3",
+   "src": "img/players/drk/dre-kindell.webp",
+   "card": "img/players/drk/card/dre-kindell.webp"
+  },
+  {
+   "key": "drk|eli shetlar",
+   "team_id": "drk",
+   "player": "Eli Shetlar",
+   "num": "10",
+   "src": "img/players/drk/eli-shetlar.webp",
+   "card": "img/players/drk/card/eli-shetlar.webp"
+  },
+  {
+   "key": "drk|gabe oldham",
+   "team_id": "drk",
+   "player": "Gabe Oldham",
+   "num": "32",
+   "src": "img/players/drk/gabe-oldham.webp",
+   "card": "img/players/drk/card/gabe-oldham.webp"
+  },
+  {
+   "key": "drk|gio quiles",
+   "team_id": "drk",
+   "player": "Gio Quiles",
+   "num": "7",
+   "src": "img/players/drk/gio-quiles.webp",
+   "card": "img/players/drk/card/gio-quiles.webp"
+  },
+  {
+   "key": "drk|griffen goodbary",
+   "team_id": "drk",
+   "player": "Griffen Goodbary",
+   "num": "2",
+   "src": "img/players/drk/griffen-goodbary.webp",
+   "card": "img/players/drk/card/griffen-goodbary.webp"
+  },
+  {
+   "key": "drk|jon carroll",
+   "team_id": "drk",
+   "player": "Jon Carroll",
+   "num": "4",
+   "src": "img/players/drk/jon-carroll.webp",
+   "card": "img/players/drk/card/jon-carroll.webp"
+  },
+  {
+   "key": "drk|justin burns",
+   "team_id": "drk",
+   "player": "Justin Burns",
+   "num": "6",
+   "src": "img/players/drk/justin-burns.webp",
+   "card": "img/players/drk/card/justin-burns.webp"
+  },
+  {
+   "key": "drk|lj rush",
+   "team_id": "drk",
+   "player": "LJ Rush",
+   "num": "11",
+   "src": "img/players/drk/lj-rush.webp",
+   "card": "img/players/drk/card/lj-rush.webp"
+  },
+  {
+   "key": "drk|mason matulis",
+   "team_id": "drk",
+   "player": "Mason Matulis",
+   "num": "13",
+   "src": "img/players/drk/mason-matulis.webp",
+   "card": "img/players/drk/card/mason-matulis.webp"
+  },
+  {
+   "key": "drk|miles flemons",
+   "team_id": "drk",
+   "player": "Miles Flemons",
+   "num": "22",
+   "src": "img/players/drk/miles-flemons.webp",
+   "card": "img/players/drk/card/miles-flemons.webp"
+  },
+  {
+   "key": "drk|owen larson",
+   "team_id": "drk",
+   "player": "Owen Larson",
+   "num": "1",
+   "src": "img/players/drk/owen-larson.webp",
+   "card": "img/players/drk/card/owen-larson.webp"
+  },
+  {
+   "key": "eva|aj casey",
+   "team_id": "eva",
+   "player": "AJ Casey",
+   "num": "23",
+   "src": "img/players/eva/aj-casey.webp",
+   "card": "img/players/eva/card/aj-casey.webp"
+  },
+  {
+   "key": "eva|aaron gutman",
+   "team_id": "eva",
+   "player": "Aaron Gutman",
+   "num": "33",
+   "src": "img/players/eva/aaron-gutman.webp",
+   "card": "img/players/eva/card/aaron-gutman.webp"
+  },
+  {
+   "key": "eva|bryce quinet",
+   "team_id": "eva",
+   "player": "Bryce Quinet",
+   "num": "0",
+   "src": "img/players/eva/bryce-quinet.webp",
+   "card": "img/players/eva/card/bryce-quinet.webp"
+  },
+  {
+   "key": "eva|bryce renn",
+   "team_id": "eva",
+   "player": "Bryce Renn",
+   "num": "32",
+   "src": "img/players/eva/bryce-renn.webp",
+   "card": "img/players/eva/card/bryce-renn.webp"
+  },
+  {
+   "key": "eva|caden symons",
+   "team_id": "eva",
+   "player": "Caden Symons",
+   "num": "24",
+   "src": "img/players/eva/caden-symons.webp",
+   "card": "img/players/eva/card/caden-symons.webp"
+  },
+  {
+   "key": "eva|david nejezchleb",
+   "team_id": "eva",
+   "player": "David Nejezchleb",
+   "num": "6",
+   "src": "img/players/eva/david-nejezchleb.webp",
+   "card": "img/players/eva/card/david-nejezchleb.webp"
+  },
+  {
+   "key": "eva|gustav winther",
+   "team_id": "eva",
+   "player": "Gustav Winther",
+   "num": "10",
+   "src": "img/players/eva/gustav-winther.webp",
+   "card": "img/players/eva/card/gustav-winther.webp"
+  },
+  {
+   "key": "eva|jake genschaw",
+   "team_id": "eva",
+   "player": "Jake Genschaw",
+   "num": "8",
+   "src": "img/players/eva/jake-genschaw.webp",
+   "card": "img/players/eva/card/jake-genschaw.webp"
+  },
+  {
+   "key": "eva|james dysonmerwe",
+   "team_id": "eva",
+   "player": "James Dyson-Merwe",
+   "num": "13",
+   "src": "img/players/eva/james-dysonmerwe.webp",
+   "card": "img/players/eva/card/james-dysonmerwe.webp"
+  },
+  {
+   "key": "eva|junior kemm",
+   "team_id": "eva",
+   "player": "Junior Kemm",
+   "num": "5",
+   "src": "img/players/eva/junior-kemm.webp",
+   "card": "img/players/eva/card/junior-kemm.webp"
+  },
+  {
+   "key": "eva|luke ellspermann",
+   "team_id": "eva",
+   "player": "Luke Ellspermann",
+   "num": "4",
+   "src": "img/players/eva/luke-ellspermann.webp",
+   "card": "img/players/eva/card/luke-ellspermann.webp"
+  },
+  {
+   "key": "eva|makuei riek",
+   "team_id": "eva",
+   "player": "Makuei Riek",
+   "num": "1",
+   "src": "img/players/eva/makuei-riek.webp",
+   "card": "img/players/eva/card/makuei-riek.webp"
+  },
+  {
+   "key": "eva|max langenfeld",
+   "team_id": "eva",
+   "player": "Max Langenfeld",
+   "num": "9",
+   "src": "img/players/eva/max-langenfeld.webp",
+   "card": "img/players/eva/card/max-langenfeld.webp"
+  },
+  {
+   "key": "eva|rafayel masumyan",
+   "team_id": "eva",
+   "player": "Rafayel Masumyan",
+   "num": "3",
+   "src": "img/players/eva/rafayel-masumyan.webp",
+   "card": "img/players/eva/card/rafayel-masumyan.webp"
+  },
+  {
+   "key": "eva|yannick pinas",
+   "team_id": "eva",
+   "player": "Yannick Pinas",
+   "num": "7",
+   "src": "img/players/eva/yannick-pinas.webp",
+   "card": "img/players/eva/card/yannick-pinas.webp"
+  },
+  {
+   "key": "ilst|chase walker",
+   "team_id": "ilst",
+   "player": "Chase Walker",
+   "num": "35",
+   "src": "img/players/ilst/chase-walker.webp",
+   "card": "img/players/ilst/card/chase-walker.webp"
+  },
+  {
+   "key": "ilst|demarion burch",
+   "team_id": "ilst",
+   "player": "Demarion Burch",
+   "num": "5",
+   "src": "img/players/ilst/demarion-burch.webp",
+   "card": "img/players/ilst/card/demarion-burch.webp"
+  },
+  {
+   "key": "ilst|deng garang",
+   "team_id": "ilst",
+   "player": "Deng Garang",
+   "num": "1",
+   "src": "img/players/ilst/deng-garang.webp",
+   "card": "img/players/ilst/card/deng-garang.webp"
+  },
+  {
+   "key": "ilst|isaac ericksen",
+   "team_id": "ilst",
+   "player": "Isaac Ericksen",
+   "num": "2",
+   "src": "img/players/ilst/isaac-ericksen.webp",
+   "card": "img/players/ilst/card/isaac-ericksen.webp"
+  },
+  {
+   "key": "ilst|johnny kinziger",
+   "team_id": "ilst",
+   "player": "Johnny Kinziger",
+   "num": "11",
+   "src": "img/players/ilst/johnny-kinziger.webp",
+   "card": "img/players/ilst/card/johnny-kinziger.webp"
+  },
+  {
+   "key": "ilst|jordan williams",
+   "team_id": "ilst",
+   "player": "Jordan Williams",
+   "num": "25",
+   "src": "img/players/ilst/jordan-williams.webp",
+   "card": "img/players/ilst/card/jordan-williams.webp"
+  },
+  {
+   "key": "ilst|leyton wolf",
+   "team_id": "ilst",
+   "player": "Leyton Wolf",
+   "num": "4",
+   "src": "img/players/ilst/leyton-wolf.webp",
+   "card": "img/players/ilst/card/leyton-wolf.webp"
+  },
+  {
+   "key": "ilst|landon wolf",
+   "team_id": "ilst",
+   "player": "Landon Wolf",
+   "num": "4",
+   "src": "img/players/ilst/leyton-wolf.webp",
+   "card": "img/players/ilst/card/leyton-wolf.webp"
+  },
+  {
+   "key": "ilst|louie semona iii",
+   "team_id": "ilst",
+   "player": "Louie Semona III",
+   "num": "33",
+   "src": "img/players/ilst/louie-semona-iii.webp",
+   "card": "img/players/ilst/card/louie-semona-iii.webp"
+  },
+  {
+   "key": "ilst|malik moore",
+   "team_id": "ilst",
+   "player": "Malik Moore",
+   "num": "9",
+   "src": "img/players/ilst/malik-moore.webp",
+   "card": "img/players/ilst/card/malik-moore.webp"
+  },
+  {
+   "key": "ilst|mason klabo",
+   "team_id": "ilst",
+   "player": "Mason Klabo",
+   "num": "3",
+   "src": "img/players/ilst/mason-klabo.webp",
+   "card": "img/players/ilst/card/mason-klabo.webp"
+  },
+  {
+   "key": "ilst|matthew szafoni",
+   "team_id": "ilst",
+   "player": "Matthew Szafoni",
+   "num": "12",
+   "src": "img/players/ilst/matthew-szafoni.webp",
+   "card": "img/players/ilst/card/matthew-szafoni.webp"
+  },
+  {
+   "key": "ilst|nick allen",
+   "team_id": "ilst",
+   "player": "Nick Allen",
+   "num": "15",
+   "src": "img/players/ilst/nick-allen.webp",
+   "card": "img/players/ilst/card/nick-allen.webp"
+  },
+  {
+   "key": "ilst|noah cleveland",
+   "team_id": "ilst",
+   "player": "Noah Cleveland",
+   "num": "0",
+   "src": "img/players/ilst/noah-cleveland.webp",
+   "card": "img/players/ilst/card/noah-cleveland.webp"
+  },
+  {
+   "key": "ilst|ty blake",
+   "team_id": "ilst",
+   "player": "Ty Blake",
+   "num": "13",
+   "src": "img/players/ilst/ty-blake.webp",
+   "card": "img/players/ilst/card/ty-blake.webp"
+  },
+  {
+   "key": "ilst|zaxton king",
+   "team_id": "ilst",
+   "player": "Zaxton King",
+   "num": "24",
+   "src": "img/players/ilst/zaxton-king.webp",
+   "card": "img/players/ilst/card/zaxton-king.webp"
+  },
+  {
+   "key": "inst|aleksa vlajic",
+   "team_id": "inst",
+   "player": "Aleksa Vlajic",
+   "num": "15",
+   "src": "img/players/inst/aleksa-vlajic.webp",
+   "card": "img/players/inst/card/aleksa-vlajic.webp"
+  },
+  {
+   "key": "inst|alessio calamita",
+   "team_id": "inst",
+   "player": "Alessio Calamita",
+   "num": "45",
+   "src": "img/players/inst/alessio-calamita.webp",
+   "card": "img/players/inst/card/alessio-calamita.webp"
+  },
+  {
+   "key": "inst|chance puryear",
+   "team_id": "inst",
+   "player": "Chance Puryear",
+   "num": "5",
+   "src": "img/players/inst/chance-puryear.webp",
+   "card": "img/players/inst/card/chance-puryear.webp"
+  },
+  {
+   "key": "inst|deshawn denson ii",
+   "team_id": "inst",
+   "player": "DeShawn Denson II",
+   "num": "0",
+   "src": "img/players/inst/deshawn-denson-ii.webp",
+   "card": "img/players/inst/card/deshawn-denson-ii.webp"
+  },
+  {
+   "key": "inst|duce paschal",
+   "team_id": "inst",
+   "player": "Duce Paschal",
+   "num": "9",
+   "src": "img/players/inst/duce-paschal.webp",
+   "card": "img/players/inst/card/duce-paschal.webp"
+  },
+  {
+   "key": "inst|ej hazelett iii",
+   "team_id": "inst",
+   "player": "EJ Hazelett III",
+   "num": "3",
+   "src": "img/players/inst/ej-hazelett-iii.webp",
+   "card": "img/players/inst/card/ej-hazelett-iii.webp"
+  },
+  {
+   "key": "inst|ej mcquillan",
+   "team_id": "inst",
+   "player": "EJ McQuillan",
+   "num": "1",
+   "src": "img/players/inst/ej-mcquillan.webp",
+   "card": "img/players/inst/card/ej-mcquillan.webp"
+  },
+  {
+   "key": "inst|greyson pritzl",
+   "team_id": "inst",
+   "player": "Greyson Pritzl",
+   "num": "12",
+   "src": "img/players/inst/greyson-pritzl.webp",
+   "card": "img/players/inst/card/greyson-pritzl.webp"
+  },
+  {
+   "key": "inst|ian thomas",
+   "team_id": "inst",
+   "player": "Ian Thomas",
+   "num": "23",
+   "src": "img/players/inst/ian-thomas.webp",
+   "card": "img/players/inst/card/ian-thomas.webp"
+  },
+  {
+   "key": "inst|jackson cooper",
+   "team_id": "inst",
+   "player": "Jackson Cooper",
+   "num": "35",
+   "src": "img/players/inst/jackson-cooper.webp",
+   "card": "img/players/inst/card/jackson-cooper.webp"
+  },
+  {
+   "key": "inst|kade speckman",
+   "team_id": "inst",
+   "player": "Kade Speckman",
+   "num": "32",
+   "src": "img/players/inst/kade-speckman.webp",
+   "card": "img/players/inst/card/kade-speckman.webp"
+  },
+  {
+   "key": "inst|karmani gregory",
+   "team_id": "inst",
+   "player": "Karmani Gregory",
+   "num": "7",
+   "src": "img/players/inst/karmani-gregory.webp",
+   "card": "img/players/inst/card/karmani-gregory.webp"
+  },
+  {
+   "key": "inst|kingston land",
+   "team_id": "inst",
+   "player": "Kingston Land",
+   "num": "11",
+   "src": "img/players/inst/kingston-land.webp",
+   "card": "img/players/inst/card/kingston-land.webp"
+  },
+  {
+   "key": "inst|maguire mitchell",
+   "team_id": "inst",
+   "player": "Maguire Mitchell",
+   "num": "13",
+   "src": "img/players/inst/maguire-mitchell.webp",
+   "card": "img/players/inst/card/maguire-mitchell.webp"
+  },
+  {
+   "key": "inst|martin kaupanger",
+   "team_id": "inst",
+   "player": "Martin Kaupanger",
+   "num": "21",
+   "src": "img/players/inst/martin-kaupanger.webp",
+   "card": "img/players/inst/card/martin-kaupanger.webp"
+  },
+  {
+   "key": "inst|meechie white",
+   "team_id": "inst",
+   "player": "Meechie White",
+   "num": "2",
+   "src": "img/players/inst/meechie-white.webp",
+   "card": "img/players/inst/card/meechie-white.webp"
+  },
+  {
+   "key": "mur|ben shtolzberg",
+   "team_id": "mur",
+   "player": "Ben Shtolzberg",
+   "num": "7",
+   "src": "img/players/mur/ben-shtolzberg.webp",
+   "card": "img/players/mur/card/ben-shtolzberg.webp"
+  },
+  {
+   "key": "mur|brayden shorter",
+   "team_id": "mur",
+   "player": "Brayden Shorter",
+   "num": "34",
+   "src": "img/players/mur/brayden-shorter.webp",
+   "card": "img/players/mur/card/brayden-shorter.webp"
+  },
+  {
+   "key": "mur|brigham rogers",
+   "team_id": "mur",
+   "player": "Brigham Rogers",
+   "num": "11",
+   "src": "img/players/mur/brigham-rogers.webp",
+   "card": "img/players/mur/card/brigham-rogers.webp"
+  },
+  {
+   "key": "mur|christian jones",
+   "team_id": "mur",
+   "player": "Christian Jones",
+   "num": "6",
+   "src": "img/players/mur/christian-jones.webp",
+   "card": "img/players/mur/card/christian-jones.webp"
+  },
+  {
+   "key": "mur|dillon butler",
+   "team_id": "mur",
+   "player": "Dillon Butler",
+   "num": "25",
+   "src": "img/players/mur/dillon-butler.webp",
+   "card": "img/players/mur/card/dillon-butler.webp"
+  },
+  {
+   "key": "mur|jonas boulefaa",
+   "team_id": "mur",
+   "player": "Jonas Boulefaa",
+   "num": "16",
+   "src": "img/players/mur/jonas-boulefaa.webp",
+   "card": "img/players/mur/card/jonas-boulefaa.webp"
+  },
+  {
+   "key": "mur|kaden magwood",
+   "team_id": "mur",
+   "player": "Kaden Magwood",
+   "num": "0",
+   "src": "img/players/mur/kaden-magwood.webp",
+   "card": "img/players/mur/card/kaden-magwood.webp"
+  },
+  {
+   "key": "mur|lachlan crate",
+   "team_id": "mur",
+   "player": "Lachlan Crate",
+   "num": "14",
+   "src": "img/players/mur/lachlan-crate.webp",
+   "card": "img/players/mur/card/lachlan-crate.webp"
+  },
+  {
+   "key": "mur|mark padjen",
+   "team_id": "mur",
+   "player": "Mark Padjen",
+   "num": "4",
+   "src": "img/players/mur/mark-padjen.webp",
+   "card": "img/players/mur/card/mark-padjen.webp"
+  },
+  {
+   "key": "mur|mathis courbon",
+   "team_id": "mur",
+   "player": "Mathis Courbon",
+   "num": "2",
+   "src": "img/players/mur/mathis-courbon.webp",
+   "card": "img/players/mur/card/mathis-courbon.webp"
+  },
+  {
+   "key": "mur|navon shabazz",
+   "team_id": "mur",
+   "player": "Navon Shabazz",
+   "num": "13",
+   "src": "img/players/mur/navon-shabazz.webp",
+   "card": "img/players/mur/card/navon-shabazz.webp"
+  },
+  {
+   "key": "mur|pavle nikolic",
+   "team_id": "mur",
+   "player": "Pavle Nikolic",
+   "num": "9",
+   "src": "img/players/mur/pavle-nikolic.webp",
+   "card": "img/players/mur/card/pavle-nikolic.webp"
+  },
+  {
+   "key": "mur|roman domon",
+   "team_id": "mur",
+   "player": "Roman Domon",
+   "num": "77",
+   "src": "img/players/mur/roman-domon.webp",
+   "card": "img/players/mur/card/roman-domon.webp"
+  },
+  {
+   "key": "mur|shon tupuola",
+   "team_id": "mur",
+   "player": "Shon Tupuola",
+   "num": "23",
+   "src": "img/players/mur/shon-tupuola.webp",
+   "card": "img/players/mur/card/shon-tupuola.webp"
+  },
+  {
+   "key": "mur|talis soulhac",
+   "team_id": "mur",
+   "player": "Talis Soulhac",
+   "num": "8",
+   "src": "img/players/mur/talis-soulhac.webp",
+   "card": "img/players/mur/card/talis-soulhac.webp"
+  },
+  {
+   "key": "siu|brock mcclure",
+   "team_id": "siu",
+   "player": "Brock McClure",
+   "num": "88",
+   "src": "img/players/siu/brock-mcclure.webp",
+   "card": "img/players/siu/card/brock-mcclure.webp"
+  },
+  {
+   "key": "siu|caden hawkins",
+   "team_id": "siu",
+   "player": "Caden Hawkins",
+   "num": "21",
+   "src": "img/players/siu/caden-hawkins.webp",
+   "card": "img/players/siu/card/caden-hawkins.webp"
+  },
+  {
+   "key": "siu|damien mayo jr",
+   "team_id": "siu",
+   "player": "Damien Mayo Jr.",
+   "num": "10",
+   "src": "img/players/siu/damien-mayo-jr.webp",
+   "card": "img/players/siu/card/damien-mayo-jr.webp"
+  },
+  {
+   "key": "siu|daniel pauliukonis",
+   "team_id": "siu",
+   "player": "Daniel Pauliukonis",
+   "num": "4",
+   "src": "img/players/siu/daniel-pauliukonis.webp",
+   "card": "img/players/siu/card/daniel-pauliukonis.webp"
+  },
+  {
+   "key": "siu|donovan hill",
+   "team_id": "siu",
+   "player": "Donovan Hill",
+   "num": "30",
+   "src": "img/players/siu/donovan-hill.webp",
+   "card": "img/players/siu/card/donovan-hill.webp"
+  },
+  {
+   "key": "siu|jaheem webber",
+   "team_id": "siu",
+   "player": "Jaheem Webber",
+   "num": "33",
+   "src": "img/players/siu/jaheem-webber.webp",
+   "card": "img/players/siu/card/jaheem-webber.webp"
+  },
+  {
+   "key": "siu|jalen haynes",
+   "team_id": "siu",
+   "player": "Jalen Haynes",
+   "num": "1",
+   "src": "img/players/siu/jalen-haynes.webp",
+   "card": "img/players/siu/card/jalen-haynes.webp"
+  },
+  {
+   "key": "siu|jaxson fugate",
+   "team_id": "siu",
+   "player": "Jaxson Fugate",
+   "num": "23",
+   "src": "img/players/siu/jaxson-fugate.webp",
+   "card": "img/players/siu/card/jaxson-fugate.webp"
+  },
+  {
+   "key": "siu|jeremiah jackson",
+   "team_id": "siu",
+   "player": "Jeremiah Jackson",
+   "num": "0",
+   "src": "img/players/siu/jeremiah-jackson.webp",
+   "card": "img/players/siu/card/jeremiah-jackson.webp"
+  },
+  {
+   "key": "siu|luke susko",
+   "team_id": "siu",
+   "player": "Luke Susko",
+   "num": "24",
+   "src": "img/players/siu/luke-susko.webp",
+   "card": "img/players/siu/card/luke-susko.webp"
+  },
+  {
+   "key": "siu|luke walsh",
+   "team_id": "siu",
+   "player": "Luke Walsh",
+   "num": "14",
+   "src": "img/players/siu/luke-walsh.webp",
+   "card": "img/players/siu/card/luke-walsh.webp"
+  },
+  {
+   "key": "siu|max pikaar",
+   "team_id": "siu",
+   "player": "Max Pikaar",
+   "num": "35",
+   "src": "img/players/siu/max-pikaar.webp",
+   "card": "img/players/siu/card/max-pikaar.webp"
+  },
+  {
+   "key": "siu|pietro ranieri",
+   "team_id": "siu",
+   "player": "Pietro Ranieri",
+   "num": "5",
+   "src": "img/players/siu/pietro-ranieri.webp",
+   "card": "img/players/siu/card/pietro-ranieri.webp"
+  },
+  {
+   "key": "siu|ty laur",
+   "team_id": "siu",
+   "player": "Ty Laur",
+   "num": "50",
+   "src": "img/players/siu/ty-laur.webp",
+   "card": "img/players/siu/card/ty-laur.webp"
+  },
+  {
+   "key": "uic|ahmad henderson ii",
+   "team_id": "uic",
+   "player": "Ahmad Henderson II",
+   "num": "0",
+   "src": "img/players/uic/ahmad-henderson-ii.webp",
+   "card": "img/players/uic/card/ahmad-henderson-ii.webp"
+  },
+  {
+   "key": "uic|andy johnson",
+   "team_id": "uic",
+   "player": "Andy Johnson",
+   "num": "14",
+   "src": "img/players/uic/andy-johnson.webp",
+   "card": "img/players/uic/card/andy-johnson.webp"
+  },
+  {
+   "key": "uic|asa thomas",
+   "team_id": "uic",
+   "player": "Asa Thomas",
+   "num": "3",
+   "src": "img/players/uic/asa-thomas.webp",
+   "card": "img/players/uic/card/asa-thomas.webp"
+  },
+  {
+   "key": "uic|benny gealer",
+   "team_id": "uic",
+   "player": "Benny Gealer",
+   "num": "55",
+   "src": "img/players/uic/benny-gealer.webp",
+   "card": "img/players/uic/card/benny-gealer.webp"
+  },
+  {
+   "key": "uic|dj hudson",
+   "team_id": "uic",
+   "player": "DJ Hudson",
+   "num": "6",
+   "src": "img/players/uic/dj-hudson.webp",
+   "card": "img/players/uic/card/dj-hudson.webp"
+  },
+  {
+   "key": "uic|dikembe shaw",
+   "team_id": "uic",
+   "player": "Dikembe Shaw",
+   "num": "18",
+   "src": "img/players/uic/dikembe-shaw.webp",
+   "card": "img/players/uic/card/dikembe-shaw.webp"
+  },
+  {
+   "key": "uic|elijah garrett",
+   "team_id": "uic",
+   "player": "Elijah Garrett",
+   "num": "2",
+   "src": "img/players/uic/elijah-garrett.webp",
+   "card": "img/players/uic/card/elijah-garrett.webp"
+  },
+  {
+   "key": "uic|gabe cupps",
+   "team_id": "uic",
+   "player": "Gabe Cupps",
+   "num": "23",
+   "src": "img/players/uic/gabe-cupps.webp",
+   "card": "img/players/uic/card/gabe-cupps.webp"
+  },
+  {
+   "key": "uic|jayce nathaniel",
+   "team_id": "uic",
+   "player": "Jayce Nathaniel",
+   "num": "1",
+   "src": "img/players/uic/jayce-nathaniel.webp",
+   "card": "img/players/uic/card/jayce-nathaniel.webp"
+  },
+  {
+   "key": "uic|lucas scroggins",
+   "team_id": "uic",
+   "player": "Lucas Scroggins",
+   "num": "10",
+   "src": "img/players/uic/lucas-scroggins.webp",
+   "card": "img/players/uic/card/lucas-scroggins.webp"
+  },
+  {
+   "key": "uic|mario wooden jr",
+   "team_id": "uic",
+   "player": "Mario Wooden Jr.",
+   "num": "8",
+   "src": "img/players/uic/mario-wooden-jr.webp",
+   "card": "img/players/uic/card/mario-wooden-jr.webp"
+  },
+  {
+   "key": "uic|mekhi lowery",
+   "team_id": "uic",
+   "player": "Mekhi Lowery",
+   "num": "22",
+   "src": "img/players/uic/mekhi-lowery.webp",
+   "card": "img/players/uic/card/mekhi-lowery.webp"
+  },
+  {
+   "key": "uic|nano barrantes",
+   "team_id": "uic",
+   "player": "Nano Barrantes",
+   "num": "4",
+   "src": "img/players/uic/nano-barrantes.webp",
+   "card": "img/players/uic/card/nano-barrantes.webp"
+  },
+  {
+   "key": "uic|rashund washington jr",
+   "team_id": "uic",
+   "player": "Rashund Washington Jr.",
+   "num": "5",
+   "src": "img/players/uic/rashund-washington-jr.webp",
+   "card": "img/players/uic/card/rashund-washington-jr.webp"
+  },
+  {
+   "key": "uic|rocco pagliocca",
+   "team_id": "uic",
+   "player": "Rocco Pagliocca",
+   "num": "13",
+   "src": "img/players/uic/rocco-pagliocca.webp",
+   "card": "img/players/uic/card/rocco-pagliocca.webp"
+  },
+  {
+   "key": "uni|cade courbat",
+   "team_id": "uni",
+   "player": "Cade Courbat",
+   "num": "15",
+   "src": "img/players/uni/cade-courbat.webp",
+   "card": "img/players/uni/card/cade-courbat.webp"
+  },
+  {
+   "key": "uni|carson vis",
+   "team_id": "uni",
+   "player": "Carson Vis",
+   "num": "8",
+   "src": "img/players/uni/carson-vis.webp",
+   "card": "img/players/uni/card/carson-vis.webp"
+  },
+  {
+   "key": "uni|geon hutchins",
+   "team_id": "uni",
+   "player": "Geon Hutchins",
+   "num": "2",
+   "src": "img/players/uni/geon-hutchins.webp",
+   "card": "img/players/uni/card/geon-hutchins.webp"
+  },
+  {
+   "key": "uni|greyson uelmen",
+   "team_id": "uni",
+   "player": "Greyson Uelmen",
+   "num": "1",
+   "src": "img/players/uni/greyson-uelmen.webp",
+   "card": "img/players/uni/card/greyson-uelmen.webp"
+  },
+  {
+   "key": "uni|ian smikle",
+   "team_id": "uni",
+   "player": "Ian Smikle",
+   "num": "35",
+   "src": "img/players/uni/ian-smikle.webp",
+   "card": "img/players/uni/card/ian-smikle.webp"
+  },
+  {
+   "key": "uni|isaiah johnsonarigu",
+   "team_id": "uni",
+   "player": "Isaiah Johnson-Arigu",
+   "num": "31",
+   "src": "img/players/uni/isaiah-johnsonarigu.webp",
+   "card": "img/players/uni/card/isaiah-johnsonarigu.webp"
+  },
+  {
+   "key": "uni|jalen wilson",
+   "team_id": "uni",
+   "player": "Jalen Wilson",
+   "num": "24",
+   "src": "img/players/uni/jalen-wilson.webp",
+   "card": "img/players/uni/card/jalen-wilson.webp"
+  },
+  {
+   "key": "uni|jaydon kimbrough",
+   "team_id": "uni",
+   "player": "Jaydon Kimbrough",
+   "num": "5",
+   "src": "img/players/uni/jaydon-kimbrough.webp",
+   "card": "img/players/uni/card/jaydon-kimbrough.webp"
+  },
+  {
+   "key": "uni|jules isebaert",
+   "team_id": "uni",
+   "player": "Jules Isebaert",
+   "num": "7",
+   "src": "img/players/uni/jules-isebaert.webp",
+   "card": "img/players/uni/card/jules-isebaert.webp"
+  },
+  {
+   "key": "uni|kyle pock",
+   "team_id": "uni",
+   "player": "Kyle Pock",
+   "num": "22",
+   "src": "img/players/uni/kyle-pock.webp",
+   "card": "img/players/uni/card/kyle-pock.webp"
+  },
+  {
+   "key": "uni|levi valdo",
+   "team_id": "uni",
+   "player": "Levi Valdo",
+   "num": "9",
+   "src": "img/players/uni/levi-valdo.webp",
+   "card": "img/players/uni/card/levi-valdo.webp"
+  },
+  {
+   "key": "uni|redek born",
+   "team_id": "uni",
+   "player": "Redek Born",
+   "num": "0",
+   "src": "img/players/uni/redek-born.webp",
+   "card": "img/players/uni/card/redek-born.webp"
+  },
+  {
+   "key": "uni|tate mccubbin",
+   "team_id": "uni",
+   "player": "Tate McCubbin",
+   "num": "3",
+   "src": "img/players/uni/tate-mccubbin.webp",
+   "card": "img/players/uni/card/tate-mccubbin.webp"
+  },
+  {
+   "key": "uni|will gerdes",
+   "team_id": "uni",
+   "player": "Will Gerdes",
+   "num": "32",
+   "src": "img/players/uni/will-gerdes.webp",
+   "card": "img/players/uni/card/will-gerdes.webp"
+  },
+  {
+   "key": "val|bruno alocen",
+   "team_id": "val",
+   "player": "Bruno Alocen",
+   "num": "4",
+   "src": "img/players/val/bruno-alocen.webp",
+   "card": "img/players/val/card/bruno-alocen.webp"
+  },
+  {
+   "key": "val|camden webster",
+   "team_id": "val",
+   "player": "Camden Webster",
+   "num": "5",
+   "src": "img/players/val/camden-webster.webp",
+   "card": "img/players/val/card/camden-webster.webp"
+  },
+  {
+   "key": "val|carter hopoi",
+   "team_id": "val",
+   "player": "Carter Hopoi",
+   "num": "13",
+   "src": "img/players/val/carter-hopoi.webp",
+   "card": "img/players/val/card/carter-hopoi.webp"
+  },
+  {
+   "key": "val|dylan moles",
+   "team_id": "val",
+   "player": "Dylan Moles",
+   "num": "3",
+   "src": "img/players/val/dylan-moles.webp",
+   "card": "img/players/val/card/dylan-moles.webp"
+  },
+  {
+   "key": "val|george richardson",
+   "team_id": "val",
+   "player": "George Richardson",
+   "num": "11",
+   "src": "img/players/val/george-richardson.webp",
+   "card": "img/players/val/card/george-richardson.webp"
+  },
+  {
+   "key": "val|hudson scroggins",
+   "team_id": "val",
+   "player": "Hudson Scroggins",
+   "num": "14",
+   "src": "img/players/val/hudson-scroggins.webp",
+   "card": "img/players/val/card/hudson-scroggins.webp"
+  },
+  {
+   "key": "val|jt pettigrew",
+   "team_id": "val",
+   "player": "JT Pettigrew",
+   "num": "7",
+   "src": "img/players/val/jt-pettigrew.webp",
+   "card": "img/players/val/card/jt-pettigrew.webp"
+  },
+  {
+   "key": "val|justin curry ii",
+   "team_id": "val",
+   "player": "Justin Curry II",
+   "num": "10",
+   "src": "img/players/val/justin-curry-ii.webp",
+   "card": "img/players/val/card/justin-curry-ii.webp"
+  },
+  {
+   "key": "val|justus mcnair",
+   "team_id": "val",
+   "player": "Justus McNair",
+   "num": "1",
+   "src": "img/players/val/justus-mcnair.webp",
+   "card": "img/players/val/card/justus-mcnair.webp"
+  },
+  {
+   "key": "val|kai yu",
+   "team_id": "val",
+   "player": "Kai Yu",
+   "num": "12",
+   "src": "img/players/val/kai-yu.webp",
+   "card": "img/players/val/card/kai-yu.webp"
+  },
+  {
+   "key": "val|kobe walker",
+   "team_id": "val",
+   "player": "Kobe Walker",
+   "num": "15",
+   "src": "img/players/val/kobe-walker.webp",
+   "card": "img/players/val/card/kobe-walker.webp"
+  },
+  {
+   "key": "val|nick lombardi",
+   "team_id": "val",
+   "player": "Nick Lombardi",
+   "num": "32",
+   "src": "img/players/val/nick-lombardi.webp",
+   "card": "img/players/val/card/nick-lombardi.webp"
+  },
+  {
+   "key": "val|rajan roberts",
+   "team_id": "val",
+   "player": "Rajan Roberts",
+   "num": "0",
+   "src": "img/players/val/rajan-roberts.webp",
+   "card": "img/players/val/card/rajan-roberts.webp"
+  },
+  {
+   "key": "val|rakim chaney",
+   "team_id": "val",
+   "player": "Rakim Chaney",
+   "num": "2",
+   "src": "img/players/val/rakim-chaney.webp",
+   "card": "img/players/val/card/rakim-chaney.webp"
+  },
+  {
+   "key": "val|sader servilus",
+   "team_id": "val",
+   "player": "Sader Servilus",
+   "num": "44",
+   "src": "img/players/val/sader-servilus.webp",
+   "card": "img/players/val/card/sader-servilus.webp"
+  },
+  {
+   "key": "val|terron garrett",
+   "team_id": "val",
+   "player": "Terron Garrett",
+   "num": "23",
+   "src": "img/players/val/terron-garrett.webp",
+   "card": "img/players/val/card/terron-garrett.webp"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Source",
+   "value": "Official team roster pages (headshots and jersey numbers), sent by Alex"
+  },
+  {
+   "label": "Teams",
+   "value": "bel, bra, drk, eva, ilst, inst, mur, siu, uic, uni, val"
+  },
+  {
+   "label": "Crop",
+   "value": "96 x 96 px, head and shoulders"
+  }
+ ]
+}
