@@ -1,0 +1,27 @@
+/* Site-only adjustments, loaded after styles.css (which stays identical to the artifact's).
+   Team accents that stay readable on every background: some official accents are too pale on white
+   (gold, yellow, gray, orange) or too dark on a dark screen (maroon, royal blue). --team-ink is the
+   accent used for thin lines, bars and the numbers of the "keys" lists. */
+#uni, .sr-tab[data-target="uni"] { --ink-l: #4B116F; }
+#val, .sr-tab[data-target="val"] { --ink-l: #5C3000; }
+#mur, .sr-tab[data-target="mur"] { --ink-l: #002144; }
+#drk, .sr-tab[data-target="drk"] { --ink-l: #004477; }
+#eva, .sr-tab[data-target="eva"] { --ink-l: #52237F; }
+#siu, .sr-tab[data-target="siu"] { --ink-d: #E79BBC; }
+#inst, .sr-tab[data-target="inst"] { --ink-d: #7EA6FF; }
+#uic, .sr-tab[data-target="uic"] { --ink-d: #FF5C7F; }
+#bel, .sr-tab[data-target="bel"] { --ink-d: #FF5A6E; }
+
+.sr-page, .sr-tab { --team-ink: var(--ink-l, var(--team-accent)); }
+@media screen and (prefers-color-scheme: dark) {
+  html:not(.sr-printing) .sr-page, html:not(.sr-printing) .sr-tab { --team-ink: var(--ink-d, var(--team-accent)); }
+}
+
+.sr-tab[aria-selected="true"] { border-bottom-color: var(--team-ink, var(--bu-red)); }
+.sr-page:not(#overview) .sr-kpi { border-top-color: var(--team-ink); }
+.sr-page:not(#overview) .sr-card .sr-h3 { border-left-color: var(--team-ink); }
+.sr-page:not(#overview) .sr-tags li { border-color: var(--team-ink); }
+.sr-page:not(#overview) .sr-keys li::marker { color: var(--team-ink); }
+
+/* A white second color (Southern Illinois, Indiana State) would vanish against a light page. */
+#siu .sr-team-head, #inst .sr-team-head { box-shadow: inset 0 -6px 0 rgb(0 0 0 / 0.12); }
